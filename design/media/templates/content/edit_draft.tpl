@@ -18,7 +18,7 @@
 
 <div class="full-form-content acc-content acc-wide">
     <div class="container acc">
-        <form method="post" action={concat( 'content/edit/', $object.id, '/', $edit_language, '/', $from_language )|ezurl}>
+        <form method="post" action={concat( 'content/edit/', $object.id, '/f/', $edit_language, '/', $from_language )|ezurl}>
 
             <div class="content-edit-meta">
                 <p>{'The currently published version is %version and was published at %time.'|i18n( 'design/ezwebin/content/edit_draft',, hash( '%version', $object.current_version, '%time', $object.published|l10n( datetime ) ) )}</p>
