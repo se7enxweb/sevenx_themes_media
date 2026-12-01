@@ -51,9 +51,10 @@
     {if $mt_meta.canonical_url|ne('')}
 <link rel="canonical" href="{$mt_meta.canonical_url|wash}" />
     {/if}
-    {* og:image and twitter:image: the object's own Open Graph image, else the class default (xrowmetadata 1.4.7) *}
-    {include uri='design:xrowmetadata/opengraph_image.tpl' meta=$mt_meta}
 {/if}
+
+{* Open Graph and Twitter Card tags: printed here only, see parts/opengraph.tpl for per-page overrides. *}
+{include uri='design:xrowmetadata/share_head.tpl' node=$node}
 
 {undef $mt_meta}
 {undef $mt_description}
