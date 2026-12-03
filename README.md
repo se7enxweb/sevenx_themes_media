@@ -336,3 +336,5 @@ Use our support systems
   by e-mail to info@se7enx.com instead of opening a public issue.
 - Commercial support, custom development and hosting for Exponential
   installations are available from 7x: https://se7enx.com
+
+**Official status:** Officially Supported for Exponential 6.

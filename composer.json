@@ -23,6 +23,7 @@
         "se7enxweb/expsite-api": "Provides the expSiteAPIContent / expSiteAPILocation value objects the theme operators resolve"
     },
     "extra": {
+        "exponential": { "status": "supported" },
         "exponential-extension-name": "sevenx_themes_media",
         "ezpublish-legacy-extension-name": "sevenx_themes_media"
     },
