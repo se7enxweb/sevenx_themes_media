@@ -51,7 +51,9 @@
                         <tr class="bglight">
                             <td colspan="6">
                                 <input type="hidden" name="ProductItemIDList[]" value="{$ProductItem__item.id}" />
-                                {if $ProductItem__item.item_object.contentobject.main_node}<a href={$ProductItem__item.item_object.contentobject.main_node.url_alias|ezurl}>{$ProductItem__item.object_name|wash}</a>{else}{$ProductItem__item.object_name|wash}{/if}
+                                {if $ProductItem__item.item_object.contentobject.main_node}
+<a href={$ProductItem__item.item_object.contentobject.main_node.url_alias|ezurl}>{$ProductItem__item.object_name|wash}</a>{else}
+{$ProductItem__item.object_name|wash}{/if}
                             </td>
                         </tr>
                         <tr class="bgdark">
@@ -135,4 +137,4 @@
         </form>
     </div>
 </div>
-{* exp:template:convert tpl->stpl md5:cc101be2b8e52ee1bd3c3989ebe76905 from templates/shop/confirmorder.tpl -- generated; a file changed by hand is not replaced without --force *}
+{* exp:template:convert tpl->stpl md5:01a5fcf9b427e979541efb40a499e92b from templates/shop/confirmorder.tpl -- generated; a file changed by hand is not replaced without --force *}

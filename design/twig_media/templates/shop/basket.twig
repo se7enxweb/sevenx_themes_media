@@ -96,7 +96,9 @@
                             <tr class="{{ Basket__ProductItem__sequence }}">
                                 <td>
                                     <input type="hidden" name="ProductItemIDList[]" value="{{ Basket__ProductItem__item.id }}" />
-                                    {% if Basket__ProductItem__item.item_object.contentobject.main_node %}<a href={{ Basket__ProductItem__item.item_object.contentobject.main_node.url_alias|ezurl }}>{{ Basket__ProductItem__item.object_name|wash }}</a>{% else %}{{ Basket__ProductItem__item.object_name|wash }}{% endif %}
+                                    {% if Basket__ProductItem__item.item_object.contentobject.main_node %}
+<a href={{ Basket__ProductItem__item.item_object.contentobject.main_node.url_alias|ezurl }}>{{ Basket__ProductItem__item.object_name|wash }}</a>{% else %}
+{{ Basket__ProductItem__item.object_name|wash }}{% endif %}
                                 </td>
                                 <td>
                                     <input class="form-control shop-qty" type="text" name="ProductItemCountList[]" value="{{ Basket__ProductItem__item.item_count }}" size="5" />
@@ -206,4 +208,4 @@
     </div>
 </div>
 {% set basket_page_name = null %}
-{# exp:template:convert tpl->twig md5:3d58b6b9d04e9eb5fc07afc691d4acc0 from templates/shop/basket.tpl -- generated; a file changed by hand is not replaced without --force #}
+{# exp:template:convert tpl->twig md5:fc57c30659f480c2c436431720003b12 from templates/shop/basket.tpl -- generated; a file changed by hand is not replaced without --force #}

@@ -20,6 +20,7 @@
      $hu_signed_in = $hu_user.is_logged_in
      $hu_label = 'User menu'|i18n( 'design/media/pagelayout' )
      $hu_basket = and( ezini( 'HeaderUserMenu', 'ShowBasket', 'menu.ini' )|ne( 'disabled' ), fetch( 'user', 'can_open', hash( 'uri', 'shop/basket' ) ) )
+     $hu_basket_url = concat( '/shop/', cond( ezini_hasvariable( 'BasketSettings', 'BasketViewName', 'shop.ini' ), ezini( 'BasketSettings', 'BasketViewName', 'shop.ini' ), 'basket' ) )
      $hu_admin_url = ''}
 {if $hu_signed_in}
     {set $hu_label = 'User menu (%name)'|i18n( 'design/media/pagelayout',, hash( '%name', $hu_user.contentobject.name ) )}
@@ -49,7 +50,7 @@
             <li><a href={'/user/password'|ezurl} data-exp-um="password">{'Change password'|i18n( 'design/media/pagelayout' )}</a></li>
             {/if}
             {if $hu_basket}
-            <li><a href={'/shop/basket'|ezurl} data-exp-um="basket">{'Cart'|i18n( 'design/media/pagelayout' )}</a></li>
+            <li><a href={$hu_basket_url|ezurl} data-exp-um="basket">{'Cart'|i18n( 'design/media/pagelayout' )}</a></li>
             {/if}
             {if $hu_admin_url|ne( '' )}
             <li><a href="{$hu_admin_url|wash}" data-exp-um="admin">{'Administration'|i18n( 'design/media/pagelayout' )}</a></li>
@@ -62,7 +63,7 @@
             <li><a href={'/user/register'|ezurl} data-exp-um="register">{'Register'|i18n( 'design/media/pagelayout' )}</a></li>
             {/if}
             {if $hu_basket}
-            <li><a href={'/shop/basket'|ezurl} data-exp-um="basket">{'Cart'|i18n( 'design/media/pagelayout' )}</a></li>
+            <li><a href={$hu_basket_url|ezurl} data-exp-um="basket">{'Cart'|i18n( 'design/media/pagelayout' )}</a></li>
             {/if}
         </ul>
     {/if}
@@ -83,5 +84,5 @@
     {/if}
     </div>
 </div>
-{undef $hu_user $hu_root $hu_signed_in $hu_label $hu_basket $hu_admin_url}
+{undef $hu_user $hu_root $hu_signed_in $hu_label $hu_basket $hu_basket_url $hu_admin_url}
 {/if}

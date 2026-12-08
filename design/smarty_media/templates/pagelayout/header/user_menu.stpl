@@ -4,6 +4,7 @@
 {$hu_signed_in = $hu_user.is_logged_in}
 {$hu_label = 'User menu'|i18n:'design/media/pagelayout'}
 {$hu_basket = and((ezini('HeaderUserMenu', 'ShowBasket', 'menu.ini'))|ne:'disabled', fetch('user', 'can_open', ['uri' => 'shop/basket']))}
+{$hu_basket_url = concat('/shop/', cond(ezini_hasvariable('BasketSettings', 'BasketViewName', 'shop.ini'), ezini('BasketSettings', 'BasketViewName', 'shop.ini'), 'basket'))}
 {$hu_admin_url = ''}
 {if $hu_signed_in}
     {$hu_label = 'User menu (%name)'|i18n:'design/media/pagelayout':expvoid():(['%name' => $hu_user.contentobject.name])}
@@ -36,7 +37,7 @@
             <li><a href={'/user/password'|ezurl} data-exp-um="password">{'Change password'|i18n:'design/media/pagelayout'}</a></li>
             {/if}
             {if $hu_basket}
-            <li><a href={'/shop/basket'|ezurl} data-exp-um="basket">{'Cart'|i18n:'design/media/pagelayout'}</a></li>
+            <li><a href={$hu_basket_url|ezurl} data-exp-um="basket">{'Cart'|i18n:'design/media/pagelayout'}</a></li>
             {/if}
             {if $hu_admin_url|ne:''}
             <li><a href="{$hu_admin_url|wash}" data-exp-um="admin">{'Administration'|i18n:'design/media/pagelayout'}</a></li>
@@ -49,7 +50,7 @@
             <li><a href={'/user/register'|ezurl} data-exp-um="register">{'Register'|i18n:'design/media/pagelayout'}</a></li>
             {/if}
             {if $hu_basket}
-            <li><a href={'/shop/basket'|ezurl} data-exp-um="basket">{'Cart'|i18n:'design/media/pagelayout'}</a></li>
+            <li><a href={$hu_basket_url|ezurl} data-exp-um="basket">{'Cart'|i18n:'design/media/pagelayout'}</a></li>
             {/if}
         </ul>
     {/if}
@@ -74,6 +75,7 @@
 {$hu_signed_in = null}
 {$hu_label = null}
 {$hu_basket = null}
+{$hu_basket_url = null}
 {$hu_admin_url = null}
 {/if}
-{* exp:template:convert tpl->stpl md5:b34a7d873b83f3bd68affbe1b238c69e from templates/pagelayout/header/user_menu.tpl -- generated; a file changed by hand is not replaced without --force *}
+{* exp:template:convert tpl->stpl md5:c3371dfc253ac77c71389ccd5712cbf2 from templates/pagelayout/header/user_menu.tpl -- generated; a file changed by hand is not replaced without --force *}

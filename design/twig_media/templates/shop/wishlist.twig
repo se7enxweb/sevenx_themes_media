@@ -21,7 +21,9 @@
                     <tr class="{{ style }}">
                         <td>
                             <input type="hidden" name="ProductItemIDList[]" value="{{ item.id }}" />
-                            {% if item.item_object.contentobject.main_node %}<a href={{ item.item_object.contentobject.main_node.url_alias|ezurl }}>{{ item.object_name|wash }}</a>{% else %}{{ item.object_name|wash }}{% endif %}
+                            {% if item.item_object.contentobject.main_node %}
+<a href={{ item.item_object.contentobject.main_node.url_alias|ezurl }}>{{ item.object_name|wash }}</a>{% else %}
+{{ item.object_name|wash }}{% endif %}
         {% if item.item_object.option_list %}
                             <ul class="shop-wishlist-options" aria-label="{{ ('Selected options'|i18n('design/ezwebin/shop/wishlist'))|wash }}">
             {% for option in item.item_object.option_list %}
@@ -41,15 +43,15 @@
             <div class="buttonblock acc-actions">
                 <input class="btn btn-primary" type="submit" name="StoreChangesButton" value="{{ 'Store'|i18n('design/ezwebin/shop/wishlist') }}" />
                 <input class="btn btn-secondary" type="submit" name="RemoveProductItemButton" value="{{ 'Remove items'|i18n('design/ezwebin/shop/wishlist') }}" />
-                <a class="btn btn-outline" href={{ 'shop/basket'|ezurl }}>{{ 'Shopping basket'|i18n('design/ezwebin/shop/basket') }}</a>
+                <a class="btn btn-outline" href={{ concat('/shop/', cond(ezini_hasvariable('BasketSettings', 'BasketViewName', 'shop.ini'), ezini('BasketSettings', 'BasketViewName', 'shop.ini'), 'basket'))|ezurl }}>{{ 'Shopping basket'|i18n('design/ezwebin/shop/basket') }}</a>
             </div>{% else %}
             <div class="full-form-response">
                 <h2>{{ 'Empty wish list'|i18n('design/ezwebin/shop/wishlist') }}</h2>
             </div>
             <div class="acc-actions">
-                <a class="btn btn-secondary" href={{ 'shop/basket'|ezurl }}>{{ 'Shopping basket'|i18n('design/ezwebin/shop/basket') }}</a>
+                <a class="btn btn-secondary" href={{ concat('/shop/', cond(ezini_hasvariable('BasketSettings', 'BasketViewName', 'shop.ini'), ezini('BasketSettings', 'BasketViewName', 'shop.ini'), 'basket'))|ezurl }}>{{ 'Shopping basket'|i18n('design/ezwebin/shop/basket') }}</a>
             </div>{% endif %}
         </form>
     </div>
 </div>
-{# exp:template:convert tpl->twig md5:287459daf9dafb5c82e3311fb4affc12 from templates/shop/wishlist.tpl -- generated; a file changed by hand is not replaced without --force #}
+{# exp:template:convert tpl->twig md5:58c3dc5ea361a3899329978210f3c6a5 from templates/shop/wishlist.tpl -- generated; a file changed by hand is not replaced without --force #}

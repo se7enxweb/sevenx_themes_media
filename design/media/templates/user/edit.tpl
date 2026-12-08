@@ -66,7 +66,7 @@
 {if fetch( 'user', 'has_access_to', hash( 'module', 'shop', 'function', 'buy' ) )}
     {def $acc_basket_count = 0}
     {foreach fetch( 'shop', 'basket' ).items as $acc_item}{set $acc_basket_count = sum( $acc_basket_count, $acc_item.item_count )}{/foreach}
-            <li><a href={'shop/basket'|ezurl}>{'Shopping basket'|i18n( 'design/ezwebin/shop/basket' )}</a>{if $acc_basket_count|gt( 0 )} <span class="acc-count">{$acc_basket_count}</span>{/if}</li>
+            <li><a href={concat( '/shop/', cond( ezini_hasvariable( 'BasketSettings', 'BasketViewName', 'shop.ini' ), ezini( 'BasketSettings', 'BasketViewName', 'shop.ini' ), 'basket' ) )|ezurl}>{'Shopping basket'|i18n( 'design/ezwebin/shop/basket' )}</a>{if $acc_basket_count|gt( 0 )} <span class="acc-count">{$acc_basket_count}</span>{/if}</li>
     {undef $acc_basket_count}
             <li><a href={'/shop/wishlist'|ezurl}>{'My wish list'|i18n( 'design/ezwebin/user/edit' )}</a></li>
 {/if}

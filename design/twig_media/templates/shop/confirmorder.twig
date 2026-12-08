@@ -57,7 +57,9 @@
                         <tr class="bglight">
                             <td colspan="6">
                                 <input type="hidden" name="ProductItemIDList[]" value="{{ ProductItem__item.id }}" />
-                                {% if ProductItem__item.item_object.contentobject.main_node %}<a href={{ ProductItem__item.item_object.contentobject.main_node.url_alias|ezurl }}>{{ ProductItem__item.object_name|wash }}</a>{% else %}{{ ProductItem__item.object_name|wash }}{% endif %}
+                                {% if ProductItem__item.item_object.contentobject.main_node %}
+<a href={{ ProductItem__item.item_object.contentobject.main_node.url_alias|ezurl }}>{{ ProductItem__item.object_name|wash }}</a>{% else %}
+{{ ProductItem__item.object_name|wash }}{% endif %}
                             </td>
                         </tr>
                         <tr class="bgdark">
@@ -139,4 +141,4 @@
         </form>
     </div>
 </div>
-{# exp:template:convert tpl->twig md5:6cfc3aecdc1196c1ea096f04bee169a5 from templates/shop/confirmorder.tpl -- generated; a file changed by hand is not replaced without --force #}
+{# exp:template:convert tpl->twig md5:07c21bc9e92e0a234c98e0e5c971ff43 from templates/shop/confirmorder.tpl -- generated; a file changed by hand is not replaced without --force #}

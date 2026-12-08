@@ -56,7 +56,7 @@
 {foreach $__loop1 as $acc_item}
 {$acc_basket_count = sum($acc_basket_count, $acc_item.item_count)}
 {/foreach}
-            <li><a href={'shop/basket'|ezurl}>{'Shopping basket'|i18n:'design/ezwebin/shop/basket'}</a>{if $acc_basket_count|gt:0}
+            <li><a href={(concat('/shop/', cond(ezini_hasvariable('BasketSettings', 'BasketViewName', 'shop.ini'), ezini('BasketSettings', 'BasketViewName', 'shop.ini'), 'basket')))|ezurl}>{'Shopping basket'|i18n:'design/ezwebin/shop/basket'}</a>{if $acc_basket_count|gt:0}
  <span class="acc-count">{$acc_basket_count}</span>{/if}
 </li>
     {$acc_basket_count = null}
@@ -64,4 +64,4 @@
         </ul>
     </div>
 </div>
-{* exp:template:convert tpl->stpl md5:f55d476f5fc608e626915cb595759a84 from templates/user/edit.tpl -- generated; a file changed by hand is not replaced without --force *}
+{* exp:template:convert tpl->stpl md5:67abc9c659c2f20e7d6dd19e0190e96a from templates/user/edit.tpl -- generated; a file changed by hand is not replaced without --force *}

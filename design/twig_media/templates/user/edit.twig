@@ -58,7 +58,7 @@
     {% for acc_item in (fetch('shop', 'basket')).items %}
 {% set acc_basket_count = sum(acc_basket_count, acc_item.item_count) %}
 {% endfor %}
-            <li><a href={{ 'shop/basket'|ezurl }}>{{ 'Shopping basket'|i18n('design/ezwebin/shop/basket') }}</a>{% if acc_basket_count|gt(0) %}
+            <li><a href={{ concat('/shop/', cond(ezini_hasvariable('BasketSettings', 'BasketViewName', 'shop.ini'), ezini('BasketSettings', 'BasketViewName', 'shop.ini'), 'basket'))|ezurl }}>{{ 'Shopping basket'|i18n('design/ezwebin/shop/basket') }}</a>{% if acc_basket_count|gt(0) %}
  <span class="acc-count">{{ acc_basket_count }}</span>{% endif %}
 </li>
     {% set acc_basket_count = null %}
@@ -66,4 +66,4 @@
         </ul>
     </div>
 </div>
-{# exp:template:convert tpl->twig md5:fb66a090d7c98e7a6980953222f5d553 from templates/user/edit.tpl -- generated; a file changed by hand is not replaced without --force #}
+{# exp:template:convert tpl->twig md5:4bc8d0d0beea3b3bf192b3fe7604b7fc from templates/user/edit.tpl -- generated; a file changed by hand is not replaced without --force #}

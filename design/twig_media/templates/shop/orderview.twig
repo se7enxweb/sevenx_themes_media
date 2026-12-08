@@ -40,7 +40,10 @@
 {% for product_item in order.product_items %}
 {% set style = expsequence(__sequence1, loop.index0) %}
                         <tr class="{{ style }}">
-                            <td>{% if product_item.item_object.contentobject.main_node %}<a href={{ product_item.item_object.contentobject.main_node.url_alias|ezurl }}>{{ product_item.object_name|wash }}</a>{% else %}{{ product_item.object_name|wash }}{% endif %}</td>
+                            <td>{% if product_item.item_object.contentobject.main_node %}
+<a href={{ product_item.item_object.contentobject.main_node.url_alias|ezurl }}>{{ product_item.object_name|wash }}</a>{% else %}
+{{ product_item.object_name|wash }}{% endif %}
+</td>
                             <td>{{ product_item.item_count }}</td>
                             <td>{{ product_item.vat_value }} %</td>
                             <td>{{ product_item.price_inc_vat|l10n('currency', locale, symbol) }}</td>
@@ -114,4 +117,4 @@
 {% set symbol = null %}
     </div>
 </div>
-{# exp:template:convert tpl->twig md5:66ca01ba589f424f9c4281bb0e34c422 from templates/shop/orderview.tpl -- generated; a file changed by hand is not replaced without --force #}
+{# exp:template:convert tpl->twig md5:684b3f4a5d66fa71bde4bbce9e6c815a from templates/shop/orderview.tpl -- generated; a file changed by hand is not replaced without --force #}

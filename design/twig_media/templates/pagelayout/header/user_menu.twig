@@ -5,6 +5,7 @@
 {% set hu_signed_in = hu_user.is_logged_in %}
 {% set hu_label = 'User menu'|i18n('design/media/pagelayout') %}
 {% set hu_basket = exp_and(ezini('HeaderUserMenu', 'ShowBasket', 'menu.ini')|ne('disabled'), fetch('user', 'can_open', {'uri': 'shop/basket'})) %}
+{% set hu_basket_url = concat('/shop/', cond(ezini_hasvariable('BasketSettings', 'BasketViewName', 'shop.ini'), ezini('BasketSettings', 'BasketViewName', 'shop.ini'), 'basket')) %}
 {% set hu_admin_url = '' %}
 {% if hu_signed_in %}
     {% set hu_label = 'User menu (%name)'|i18n('design/media/pagelayout', expvoid(), {'%name': hu_user.contentobject.name}) %}
@@ -36,7 +37,7 @@
             <li><a href={{ '/user/password'|ezurl }} data-exp-um="password">{{ 'Change password'|i18n('design/media/pagelayout') }}</a></li>
             {% endif %}
             {% if hu_basket %}
-            <li><a href={{ '/shop/basket'|ezurl }} data-exp-um="basket">{{ 'Cart'|i18n('design/media/pagelayout') }}</a></li>
+            <li><a href={{ hu_basket_url|ezurl }} data-exp-um="basket">{{ 'Cart'|i18n('design/media/pagelayout') }}</a></li>
             {% endif %}
             {% if hu_admin_url|ne('') %}
             <li><a href="{{ hu_admin_url|wash }}" data-exp-um="admin">{{ 'Administration'|i18n('design/media/pagelayout') }}</a></li>
@@ -49,7 +50,7 @@
             <li><a href={{ '/user/register'|ezurl }} data-exp-um="register">{{ 'Register'|i18n('design/media/pagelayout') }}</a></li>
             {% endif %}
             {% if hu_basket %}
-            <li><a href={{ '/shop/basket'|ezurl }} data-exp-um="basket">{{ 'Cart'|i18n('design/media/pagelayout') }}</a></li>
+            <li><a href={{ hu_basket_url|ezurl }} data-exp-um="basket">{{ 'Cart'|i18n('design/media/pagelayout') }}</a></li>
             {% endif %}
         </ul>
     {% endif %}
@@ -74,6 +75,7 @@
 {% set hu_signed_in = null %}
 {% set hu_label = null %}
 {% set hu_basket = null %}
+{% set hu_basket_url = null %}
 {% set hu_admin_url = null %}
 {% endif %}
-{# exp:template:convert tpl->twig md5:2b0d68da6bd57f9c55189306ac64519d from templates/pagelayout/header/user_menu.tpl -- generated; a file changed by hand is not replaced without --force #}
+{# exp:template:convert tpl->twig md5:baaa9b2f1220e50d60e63e887af7d6d2 from templates/pagelayout/header/user_menu.tpl -- generated; a file changed by hand is not replaced without --force #}

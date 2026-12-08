@@ -41,14 +41,14 @@
             <div class="buttonblock acc-actions">
                 <input class="btn btn-primary" type="submit" name="StoreChangesButton" value="{'Store'|i18n( 'design/ezwebin/shop/wishlist' )}" />
                 <input class="btn btn-secondary" type="submit" name="RemoveProductItemButton" value="{'Remove items'|i18n( 'design/ezwebin/shop/wishlist' )}" />
-                <a class="btn btn-outline" href={'shop/basket'|ezurl}>{'Shopping basket'|i18n( 'design/ezwebin/shop/basket' )}</a>
+                <a class="btn btn-outline" href={concat( '/shop/', cond( ezini_hasvariable( 'BasketSettings', 'BasketViewName', 'shop.ini' ), ezini( 'BasketSettings', 'BasketViewName', 'shop.ini' ), 'basket' ) )|ezurl}>{'Shopping basket'|i18n( 'design/ezwebin/shop/basket' )}</a>
             </div>
 {else}
             <div class="full-form-response">
                 <h2>{'Empty wish list'|i18n( 'design/ezwebin/shop/wishlist' )}</h2>
             </div>
             <div class="acc-actions">
-                <a class="btn btn-secondary" href={'shop/basket'|ezurl}>{'Shopping basket'|i18n( 'design/ezwebin/shop/basket' )}</a>
+                <a class="btn btn-secondary" href={concat( '/shop/', cond( ezini_hasvariable( 'BasketSettings', 'BasketViewName', 'shop.ini' ), ezini( 'BasketSettings', 'BasketViewName', 'shop.ini' ), 'basket' ) )|ezurl}>{'Shopping basket'|i18n( 'design/ezwebin/shop/basket' )}</a>
             </div>
 {/if}
         </form>
