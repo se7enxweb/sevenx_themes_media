@@ -21,7 +21,7 @@
                     <tr class="{{ style }}">
                         <td>
                             <input type="hidden" name="ProductItemIDList[]" value="{{ item.id }}" />
-                            <a href={{ concat('/content/view/full/', item.node_id, '/')|ezurl }}>{{ item.object_name|wash }}</a>
+                            {% if item.item_object.contentobject.main_node %}<a href={{ item.item_object.contentobject.main_node.url_alias|ezurl }}>{{ item.object_name|wash }}</a>{% else %}{{ item.object_name|wash }}{% endif %}
         {% if item.item_object.option_list %}
                             <ul class="shop-wishlist-options" aria-label="{{ ('Selected options'|i18n('design/ezwebin/shop/wishlist'))|wash }}">
             {% for option in item.item_object.option_list %}

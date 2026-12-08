@@ -96,7 +96,7 @@
                             <tr class="{{ Basket__ProductItem__sequence }}">
                                 <td>
                                     <input type="hidden" name="ProductItemIDList[]" value="{{ Basket__ProductItem__item.id }}" />
-                                    <a href={{ concat('/content/view/full/', Basket__ProductItem__item.node_id, '/')|ezurl }}>{{ Basket__ProductItem__item.object_name|wash }}</a>
+                                    {% if Basket__ProductItem__item.item_object.contentobject.main_node %}<a href={{ Basket__ProductItem__item.item_object.contentobject.main_node.url_alias|ezurl }}>{{ Basket__ProductItem__item.object_name|wash }}</a>{% else %}{{ Basket__ProductItem__item.object_name|wash }}{% endif %}
                                 </td>
                                 <td>
                                     <input class="form-control shop-qty" type="text" name="ProductItemCountList[]" value="{{ Basket__ProductItem__item.item_count }}" size="5" />

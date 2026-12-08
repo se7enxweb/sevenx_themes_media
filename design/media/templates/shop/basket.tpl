@@ -94,7 +94,7 @@
                             <tr class="{$Basket:ProductItem:sequence}">
                                 <td>
                                     <input type="hidden" name="ProductItemIDList[]" value="{$Basket:ProductItem:item.id}" />
-                                    <a href={concat("/content/view/full/",$Basket:ProductItem:item.node_id,"/")|ezurl}>{$Basket:ProductItem:item.object_name|wash}</a>
+                                    {if $Basket:ProductItem:item.item_object.contentobject.main_node}<a href={$Basket:ProductItem:item.item_object.contentobject.main_node.url_alias|ezurl}>{$Basket:ProductItem:item.object_name|wash}</a>{else}{$Basket:ProductItem:item.object_name|wash}{/if}
                                 </td>
                                 <td>
                                     <input class="form-control shop-qty" type="text" name="ProductItemCountList[]" value="{$Basket:ProductItem:item.item_count}" size="5" />

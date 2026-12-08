@@ -57,7 +57,7 @@
                         <tr class="bglight">
                             <td colspan="6">
                                 <input type="hidden" name="ProductItemIDList[]" value="{{ ProductItem__item.id }}" />
-                                <a href={{ concat('/content/view/full/', ProductItem__item.node_id, '/')|ezurl }}>{{ ProductItem__item.object_name|wash }}</a>
+                                {% if ProductItem__item.item_object.contentobject.main_node %}<a href={{ ProductItem__item.item_object.contentobject.main_node.url_alias|ezurl }}>{{ ProductItem__item.object_name|wash }}</a>{% else %}{{ ProductItem__item.object_name|wash }}{% endif %}
                             </td>
                         </tr>
                         <tr class="bgdark">
