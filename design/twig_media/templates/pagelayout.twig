@@ -78,7 +78,9 @@
 {% set el_layout = false %}
 {% set el_node_id = 0 %}
 {% set mp = module_params() %}
-{% set el_use_layout = exp_and(is_set(mp.module_name), mp.module_name|eq('content'), is_set(mp.function_name), mp.function_name|eq('view'), is_set(mp.parameters.ViewMode), mp.parameters.ViewMode|eq('full')) %}
+{# An error page (error/kernel/<n>.tpl) is never drawn in a layout: a layout has no block for it (pagelayout.tpl of media). #}
+{% set el_error_page = exp_and(is_array(module_result), is_set(module_result.errorNumber)) %}
+{% set el_use_layout = exp_and(exp_not(el_error_page), is_set(mp.module_name), mp.module_name|eq('content'), is_set(mp.function_name), mp.function_name|eq('view'), is_set(mp.parameters.ViewMode), mp.parameters.ViewMode|eq('full')) %}
 {% if el_use_layout %}
     {% if exp_and(is_array(module_result.content_info), is_set(module_result.content_info.node_id), module_result.content_info.node_id|gt(0)) %}
         {% set el_node_id = module_result.content_info.node_id %}
@@ -90,7 +92,7 @@
     {% else %}
         {% set el_layout = fetch('explayouts', 'resolve_layout', {}) %}
     {% endif %}
-{% elseif exp_and(is_set(mp.module_name), mp.module_name|ne('')) %}
+{% elseif exp_and(exp_not(el_error_page), is_set(mp.module_name), mp.module_name|ne('')) %}
     
     {% set el_layout = fetch('explayouts', 'resolve_route_layout', {}) %}
 {% endif %}

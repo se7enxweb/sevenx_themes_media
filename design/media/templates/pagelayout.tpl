@@ -70,7 +70,11 @@
 {def $el_layout = false()}
 {def $el_node_id = 0}
 {def $mp = module_params()}
-{def $el_use_layout = and( is_set($mp.module_name), $mp.module_name|eq('content'), is_set($mp.function_name), $mp.function_name|eq('view'), is_set($mp.parameters.ViewMode), $mp.parameters.ViewMode|eq('full') )}
+{* An error page (the kernel's error/kernel/<n>.tpl: not found, access denied with its sign-in form ...) is never
+   drawn in a layout: a layout has no block for it, so a content/view address refused with a 403 used to show the
+   front page's layout without the error and without the sign-in form. *}
+{def $el_error_page = and( is_array( $module_result ), is_set( $module_result.errorNumber ) )}
+{def $el_use_layout = and( $el_error_page|not, is_set($mp.module_name), $mp.module_name|eq('content'), is_set($mp.function_name), $mp.function_name|eq('view'), is_set($mp.parameters.ViewMode), $mp.parameters.ViewMode|eq('full') )}
 {if $el_use_layout}
     {if and(is_array($module_result.content_info), is_set($module_result.content_info.node_id), $module_result.content_info.node_id|gt(0))}
         {set $el_node_id = $module_result.content_info.node_id}
@@ -84,7 +88,7 @@
     {else}
         {set $el_layout = fetch('explayouts','resolve_layout',hash())}
     {/if}
-{elseif and( is_set($mp.module_name), $mp.module_name|ne('') )}
+{elseif and( $el_error_page|not, is_set($mp.module_name), $mp.module_name|ne('') )}
     {* Other pages (search, user, a module of an extension) get a layout only from a mapping with a route target that
        names their module view: the path rules and the catch-all keep to content pages. *}
     {set $el_layout = fetch('explayouts','resolve_route_layout',hash())}
