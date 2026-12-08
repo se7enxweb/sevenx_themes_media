@@ -4815,11 +4815,30 @@ Object.defineProperty(__WEBPACK_DEFAULT_EXPORT__, "name", { value: "default", co
     body: new FormData(this.form)
   };
   fetch(action, options).then(function (response) {
+    // The request shield asks for a browser check before it lets a form post through (429, X-RS: challenge ...).
+    // A script cannot pass that check, so the form is posted the normal way: the browser shows the check, passes
+    // it and lands on the result page. HTMLFormElement.submit() fires no submit event, so this runs once.
+    if (response.status === 429 && /challenge/i.test(response.headers.get('X-RS') || '')) {
+      formContainer.classList.remove('loading');
+      HTMLFormElement.prototype.submit.call(_this.form);
+      return null;
+    }
     if (!response.ok) {
       throw new Error('Something went wrong');
     }
-    return response.text();
+    return response.text().then(function (text) {
+      // A whole page (the result page content/collectedinfo the kernel redirects to after collecting) is opened,
+      // not put into the form's place; a fragment (the form again with its messages) is.
+      if (/^\s*(<!doctype|<html)/i.test(text)) {
+        window.location.assign(response.url);
+        return null;
+      }
+      return text;
+    });
   }).then(function (text) {
+    if (text === null) {
+      return;
+    }
     formContainer.innerHTML = text.trim();
     formContainer.classList.remove('loading');
     formContainer.scrollIntoView({

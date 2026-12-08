@@ -84,4 +84,11 @@ MatchFile=node/view/payload/payload.tpl
 Subdir=templates
 Match[class_identifier]=ng_contact_form
 
+[content/collectedinfo#ng_contact_form]
+# The result page after the contact form was sent (collect.ini DisplayList[form]=result)
+Source=content/collectedinfo/form.tpl
+MatchFile=content/collectedinfo/ng_contact_form.tpl
+Subdir=templates
+Match[class_identifier]=ng_contact_form
+
 */ ?>
