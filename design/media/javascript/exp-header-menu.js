@@ -10,6 +10,11 @@
  * what it lacks: Escape closes the search and gives the focus back to its button, and the button's aria-expanded
  * follows the class also when something else removes it (the main menu button does).
  *
+ * The main menu (the phones' hamburger button) is opened by the design's header script as well (the class
+ * mainnav-active on <html>). This file adds: the button's aria-expanded follows the class, Escape closes the menu and
+ * gives the focus back to the button, and a click outside the header or on the open menu's empty space closes it.
+ * Closing goes through the button itself, so the header script puts the page back where it was scrolled to.
+ *
  * One header menu at a time: opening the user menu closes the search and the main menu; opening the search or the
  * main menu closes the user menu.
  */
@@ -60,14 +65,36 @@
             }
         }
 
-        // the search button's state follows the class, whoever changes it
-        if (searchButton && window.MutationObserver) {
+        // the search and menu buttons' state follows the classes, whoever changes them
+        function syncExpanded(button, cls) {
+            if (!button) return;
+            var open = root.classList.contains(cls);
+            if ((button.getAttribute('aria-expanded') === 'true') !== open) {
+                button.setAttribute('aria-expanded', open ? 'true' : 'false');
+            }
+        }
+        if ((searchButton || navButton) && window.MutationObserver) {
             new MutationObserver(function () {
-                var open = root.classList.contains(SEARCH_OPEN);
-                if ((searchButton.getAttribute('aria-expanded') === 'true') !== open) {
-                    searchButton.setAttribute('aria-expanded', open ? 'true' : 'false');
-                }
+                syncExpanded(searchButton, SEARCH_OPEN);
+                syncExpanded(navButton, NAV_OPEN);
             }).observe(root, { attributes: true, attributeFilter: ['class'] });
+        }
+        if (navButton) {
+            navButton.addEventListener('click', function () {
+                if (userOpen()) setUser(false, false);
+            });
+            // the header script toggles the class in its own click handler; the state is read after it has run
+            navButton.addEventListener('click', function () {
+                window.setTimeout(function () { syncExpanded(navButton, NAV_OPEN); }, 0);
+            });
+            document.addEventListener('click', function (e) {
+                if (!root.classList.contains(NAV_OPEN) || !e.target || !e.target.closest) return;
+                var t = e.target;
+                if (navButton.contains(t)) return;
+                var inHeader = header.contains(t);
+                var menuSpace = t.closest('.main-navigation') && !t.closest('a, button, .submenu-trigger');
+                if (!inHeader || menuSpace) navButton.click();
+            });
         }
         if (searchButton) {
             searchButton.addEventListener('click', function () {
@@ -116,6 +143,12 @@
                 var search = searchButton ? searchButton.closest('.header-search') : null;
                 e.preventDefault();
                 closeSearch(!!search && search.contains(active));
+                return;
+            }
+            if (navButton && root.classList.contains(NAV_OPEN)) {
+                e.preventDefault();
+                navButton.click();
+                navButton.focus();
             }
         });
     }

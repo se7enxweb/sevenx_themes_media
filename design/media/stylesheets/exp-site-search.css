@@ -30,10 +30,10 @@
     color: var(--exp-on-accent);
 }
 
-/* the header form is the list's anchor; on phones the list takes the open form's width */
-.header-search .navbar-search {
-    position: relative;
-}
+/* the header form is the list's anchor: index.css places it absolutely (beside the search button on desktops,
+ * as a full-width row below the header bar on phones, exp-header-menu.css), which anchors the list as well. It must
+ * not be made relative here: in the flow it widened the header search by its padding, squeezed the logo on phones
+ * and left the open field a few pixels wide. On phones the list takes the open form's width. */
 
 .header-search .exps-suggest {
     inset-inline-start: auto;

@@ -139,7 +139,22 @@
 }
 
 /* ── Phones and tablets ────────────────────────────────────────────────── */
+/* The bar: the logo on the left, every button on the right (color mode, search, user, language, menu). The buttons
+ * keep their size and the logo gives way first, never below 7.5rem. The open search form is a row of its own below
+ * the bar, the header's full width: a 44px field in 16px type (iOS does not zoom into it) and a visible button. */
 @media (max-width: 991.98px) {
+    .site-header .header-content .site-logo {
+        flex: 0 1 auto;
+        min-width: 7.5rem;
+        margin-right: auto;
+    }
+    .site-header .header-content .header-theme,
+    .site-header .header-content .header-search,
+    .site-header .header-content .header-user,
+    .site-header .header-content .language-selector,
+    .site-header .header-content .mainnav-toggle {
+        flex: none;
+    }
     .site-header .header-content .header-user {
         order: 3;
     }
@@ -147,6 +162,7 @@
     .site-header .header-content .header-user,
     .site-header .header-content .header-search {
         position: static;
+        height: var(--header-height);
     }
     .header-user-menu {
         right: 0;
@@ -154,6 +170,7 @@
         max-width: 100%;
     }
     .site-header .header-search .navbar-search {
+        position: absolute;
         top: 100%;
         right: 0;
         bottom: auto;
@@ -161,7 +178,7 @@
         width: auto;
         align-items: center;
         gap: 0.5rem;
-        padding: 0.75rem 1rem;
+        padding: 0.75rem max(1rem, env(safe-area-inset-right)) 0.75rem max(1rem, env(safe-area-inset-left));
         box-shadow: var(--hm-shadow);
         transition: opacity 0.23s;
     }
@@ -170,9 +187,13 @@
         transition: opacity 0.23s;
     }
     .site-header .header-search .search-query {
+        flex: 1 1 auto;
         min-width: 0;
         height: var(--hm-target);
-        font-size: 1rem;
+        min-height: var(--hm-target);
+        padding: 0 0.25rem;
+        font-size: 16px;
+        line-height: 1.25;
     }
     .site-header .header-search .search-submit {
         position: static;
@@ -183,6 +204,7 @@
         border: 0;
         background: var(--hm-ink);
         color: var(--hm-yellow);
+        font-size: 1rem;
         font-weight: 700;
     }
     .site-header .header-search .search-submit:focus-visible {
@@ -190,5 +212,15 @@
     }
     .searchbox-active .header-search.filled .searchbox-toggle {
         pointer-events: auto;
+    }
+}
+
+/* Phones: the four buttons narrow to the 44px touch target, so a 375px screen keeps the logo at full size */
+@media (max-width: 575.98px) {
+    .site-header .header-content .header-theme-toggle,
+    .site-header .header-content .header-search .searchbox-toggle,
+    .site-header .header-content .header-user-toggle,
+    .site-header .header-content .mainnav-toggle {
+        width: var(--hm-target);
     }
 }
