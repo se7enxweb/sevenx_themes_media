@@ -4961,7 +4961,11 @@ var uploadVideoTemplate = function uploadVideoTemplate(_ref) {
   var collectedVideoOptions = _ref.collectedVideoOptions,
     videoSource = _ref.videoSource,
     autoplayAttribute = _ref.autoplayAttribute;
-  return "<video\n    id=\"".concat(collectedVideoOptions.id, "\"\n    data-setup='{}'\n    class=\"video-js ").concat(collectedVideoOptions.class, "\"\n    ").concat(collectedVideoOptions.controls, "\n    preload=\"").concat(collectedVideoOptions.preload, "\"\n    width=\"").concat(collectedVideoOptions.width, "\"\n    poster=\"").concat(collectedVideoOptions.poster, "\"\n    ").concat(autoplayAttribute, ">\n    ").concat(videoSource, "\n  </video>");
+  // A video without a poster image has "poster": null in its options; writing that out as poster="null" makes the
+  // browser request /null, so the attribute is left out when there is no poster.
+  var poster = collectedVideoOptions.poster;
+  var posterAttribute = typeof poster === 'string' && poster !== '' && poster !== 'null' && poster !== 'undefined' ? "\n    poster=\"".concat(poster, "\"") : '';
+  return "<video\n    id=\"".concat(collectedVideoOptions.id, "\"\n    data-setup='{}'\n    class=\"video-js ").concat(collectedVideoOptions.class, "\"\n    ").concat(collectedVideoOptions.controls, "\n    preload=\"").concat(collectedVideoOptions.preload, "\"\n    width=\"").concat(collectedVideoOptions.width, "\"").concat(posterAttribute, "\n    ").concat(autoplayAttribute, ">\n    ").concat(videoSource, "\n  </video>");
 };
 var iframeEmbedTemplate = function iframeEmbedTemplate(_ref2) {
   var videoTitle = _ref2.videoTitle,
