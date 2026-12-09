@@ -14553,6 +14553,12 @@ h6,
   line-height: 1.33;
 }
 
+.ngl-block.whitespace-top-mini {
+  padding-top: 1rem;
+}
+.ngl-block.whitespace-bottom-mini {
+  padding-bottom: 1rem;
+}
 .ngl-block.whitespace-top-small {
   padding-top: 2rem;
 }
