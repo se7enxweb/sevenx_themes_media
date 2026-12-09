@@ -2698,6 +2698,14 @@ class sevenxThemesMediaOperators
      * Tags linked to a content object via the imported eztags link table
      * (the eztags extension itself is not installed on this install).
      * Returns array of hash('id', 'keyword').
+     *
+     * Only the links of the object's own eztags fields in its current version
+     * are read: $field names one of those fields, or with a leading "-" leaves
+     * one out ('-main_topic': every tag field but the main topic). The tag
+     * import left link rows behind that point at no field of the object (an
+     * attribute id of 0, of another datatype or of an earlier version); read
+     * with the rest, they put a keyword in front of the editor's order or
+     * listed a tag on content whose tag field is empty.
      */
     protected function contentTags( $value, $field = null )
     {
@@ -2706,34 +2714,28 @@ class sevenxThemesMediaOperators
             return array();
 
         $objectId = (int)$object->attribute( 'id' );
+        $version = (int)$object->attribute( 'current_version' );
         $db = eZDB::instance();
 
-        $fieldFilter = '';
-        $filterAttrIds = array();
-        $filterExcludes = false;
+        $exclude = false;
+        $identifier = null;
         if ( $field !== null && $field !== '' )
         {
             $exclude = strpos( $field, '-' ) === 0;
             $identifier = $exclude ? substr( $field, 1 ) : $field;
-            $attrIds = array();
-            $dataMap = $object->dataMap();
-            foreach ( $dataMap as $key => $attr )
-            {
-                if ( $key === $identifier && $attr instanceof eZContentObjectAttribute )
-                    $attrIds[] = (int)$attr->attribute( 'id' );
-            }
-            if ( !empty( $attrIds ) )
-            {
-                $inList = implode( ',', $attrIds );
-                if ( $exclude )
-                    $fieldFilter = " AND l.objectattribute_id NOT IN ($inList)";
-                else
-                    $fieldFilter = " AND l.objectattribute_id IN ($inList)";
-
-                $filterAttrIds = $attrIds;
-                $filterExcludes = $exclude;
-            }
         }
+
+        $attrIds = array();
+        foreach ( $object->dataMap() as $key => $attr )
+        {
+            if ( !$attr instanceof eZContentObjectAttribute || $attr->attribute( 'data_type_string' ) !== 'eztags' )
+                continue;
+            if ( $identifier !== null && ( $key === $identifier ) === $exclude )
+                continue;
+            $attrIds[] = (int)$attr->attribute( 'id' );
+        }
+        if ( !$attrIds )
+            return array();
 
         try
         {
@@ -2744,7 +2746,7 @@ class sevenxThemesMediaOperators
                 // tags for every object and the tag list vanished from every
                 // page that renders one. The two collections are read
                 // separately and matched below.
-                $rows = $this->contentTagRowsOnMongo( $objectId, $filterAttrIds, $filterExcludes );
+                $rows = $this->contentTagRowsOnMongo( $objectId, $attrIds, $version );
             }
             else
             {
@@ -2754,7 +2756,9 @@ class sevenxThemesMediaOperators
                 $rows = $db->arrayQuery(
                     'SELECT t.id, t.keyword, t.parent_id, l.priority FROM eztags t ' .
                     'JOIN eztags_attribute_link l ON l.keyword_id = t.id ' .
-                    'WHERE l.object_id = ' . $objectId . $fieldFilter .
+                    'WHERE l.object_id = ' . $objectId .
+                    ' AND l.objectattribute_id IN (' . implode( ',', $attrIds ) . ')' .
+                    ' AND l.objectattribute_version = ' . $version .
                     ' ORDER BY l.priority, l.id'
                 );
             }
@@ -2786,33 +2790,32 @@ class sevenxThemesMediaOperators
     /**
      * The rows contentTags() would have got from its JOIN, read from MongoDB.
      *
-     * eztags_attribute_link is read for the object, narrowed by the same
-     * attribute filter the SQL applies, and the keywords are looked up in
+     * eztags_attribute_link is read for the object, narrowed to the same
+     * attributes and version the SQL names, and the keywords are looked up in
      * eztags. The result keeps the shape and the ordering the caller expects
      * - link priority, then link id - so the de-duplication that follows is
      * unchanged.
      *
      * @param int $objectId
-     * @param array $filterAttrIds attribute ids the filter names, if any
-     * @param bool $filterExcludes true when those ids are to be left out
+     * @param int[] $attrIds the eztags attribute ids whose links are read
+     * @param int $version the object's current version
      * @return array rows of id, keyword, parent_id, priority
      */
-    protected function contentTagRowsOnMongo( $objectId, array $filterAttrIds, $filterExcludes )
+    protected function contentTagRowsOnMongo( $objectId, array $attrIds, $version )
     {
         $db = eZDB::instance();
 
-        $links = $db->arrayQuery( 'SELECT id, keyword_id, objectattribute_id, priority'
+        $links = $db->arrayQuery( 'SELECT id, keyword_id, objectattribute_id, objectattribute_version, priority'
             . ' FROM eztags_attribute_link WHERE object_id = ' . (int)$objectId );
 
         $wanted = array();
         foreach ( (array)$links as $link )
         {
-            if ( $filterAttrIds )
-            {
-                $listed = in_array( (int)$link['objectattribute_id'], $filterAttrIds, true );
-                if ( $filterExcludes ? $listed : !$listed )
-                    continue;
-            }
+            if ( !in_array( (int)$link['objectattribute_id'], $attrIds, true ) )
+                continue;
+            // a document without the column is taken as the current version
+            if ( isset( $link['objectattribute_version'] ) && (int)$link['objectattribute_version'] !== (int)$version )
+                continue;
 
             $wanted[] = array(
                 'keyword_id' => (int)$link['keyword_id'],
