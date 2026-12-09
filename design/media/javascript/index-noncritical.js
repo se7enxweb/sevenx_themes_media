@@ -3648,7 +3648,13 @@ var FormModal = /*#__PURE__*/function () {
     value: function handleOpenModal(event) {
       event.preventDefault();
       var url = this.trigger.dataset.url;
-      fetch(url).then(function (response) {
+      // The pop-up is a fragment of the PHP view info-collection/view-modal. "X-Exp-SSR: off" asks the front to answer
+      // it from PHP also under a prefix a server-side renderer serves (/react/), which knows no such page and says 404.
+      fetch(url, {
+        headers: {
+          'X-Exp-SSR': 'off'
+        }
+      }).then(function (response) {
         if (!response.ok) {
           throw new Error();
         }
