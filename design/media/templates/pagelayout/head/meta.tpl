@@ -1,5 +1,4 @@
 <meta name="generator" content="{'Exponential powered by 7x'|i18n('design/media/pagelayout')}">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2">
 <meta name="theme-color" content="#ffffff">
 
 {def $mt_meta = false()}

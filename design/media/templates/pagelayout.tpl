@@ -35,6 +35,7 @@
 <html lang="{$site.http_equiv.Content-language|wash}">
 <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2">
     {include uri='design:pagelayout/head/title.tpl'}
     {include uri='design:pagelayout/head/meta.tpl'}
     {include uri='design:pagelayout/head/link.tpl'}
@@ -53,6 +54,7 @@
 <html lang="{$site.http_equiv.Content-language|wash}">
 <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2">
     {include uri='design:pagelayout/head/title.tpl'}
     {include uri='design:pagelayout/head/meta.tpl'}
     {if and($node, $node.class_identifier|eq('ng_recipe'))}

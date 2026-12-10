@@ -1,5 +1,4 @@
 <meta name="generator" content="{'Exponential powered by 7x'|i18n:'design/media/pagelayout'}">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2">
 <meta name="theme-color" content="#ffffff">
 {$mt_meta = false}
 {if $node}
@@ -38,9 +37,9 @@
     {if $mt_meta.canonical_url|ne:''}
 <link rel="canonical" href="{$mt_meta.canonical_url|wash}" />
     {/if}
-    
-    {expinclude uri='design:xrowmetadata/opengraph_image.tpl' meta=$mt_meta}{/if}
-{$mt_meta = null}
+{/if}
+
+{expinclude uri='design:xrowmetadata/share_head.tpl' node=$node}{$mt_meta = null}
 {$mt_description = null}
 
 {if $node}
@@ -74,4 +73,4 @@
 </script>{$mt_last = null}
 {$mt_license = null}
 {$mt_license_ld = null}
-{* exp:template:convert tpl->stpl md5:e487f38231492a76742b7c1d97e2c82d from templates/pagelayout/head/meta.tpl -- generated; a file changed by hand is not replaced without --force *}
+{* exp:template:convert tpl->stpl md5:ef1e9e58b958fc8f3b8103a79ea54860 from templates/pagelayout/head/meta.tpl -- generated; a file changed by hand is not replaced without --force *}

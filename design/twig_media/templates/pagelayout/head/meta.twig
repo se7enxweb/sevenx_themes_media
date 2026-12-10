@@ -1,5 +1,4 @@
 <meta name="generator" content="{{ 'Exponential powered by 7x'|i18n('design/media/pagelayout') }}">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2">
 <meta name="theme-color" content="#ffffff">
 {% set mt_meta = false %}
 {% if node %}
@@ -38,9 +37,9 @@
     {% if mt_meta.canonical_url|ne('') %}
 <link rel="canonical" href="{{ mt_meta.canonical_url|wash }}" />
     {% endif %}
-    
-    {% expinclude uri='design:xrowmetadata/opengraph_image.tpl' meta=mt_meta %}
 {% endif %}
+
+{% expinclude uri='design:xrowmetadata/share_head.tpl' node=node %}
 {% set mt_meta = null %}
 {% set mt_description = null %}
 
@@ -76,4 +75,4 @@
 </script>{% set mt_last = null %}
 {% set mt_license = null %}
 {% set mt_license_ld = null %}
-{# exp:template:convert tpl->twig md5:22deb73762207c10ab08deb6d2c132fa from templates/pagelayout/head/meta.tpl -- generated; a file changed by hand is not replaced without --force #}
+{# exp:template:convert tpl->twig md5:30664e86c4d353106ff606ebbcc0676d from templates/pagelayout/head/meta.tpl -- generated; a file changed by hand is not replaced without --force #}
