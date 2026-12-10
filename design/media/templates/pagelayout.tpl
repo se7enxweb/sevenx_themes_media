@@ -115,7 +115,9 @@
    paging included) and the visitor's roles and limitations; the siteaccess is part of every cache-block
    key, and a publish of content, of a layout or of a layout rule expires it. The visitor's own part, the
    user menu with the basket, is never kept: pagelayout/header.tpl writes a marker in its place while
-   exp_dynamic_parts is 1, and the user menu is rendered fresh into it below, on every request. *}
+   exp_dynamic_parts is 1, and the user menu is rendered fresh into it below, on every request. The footer's
+   page formats line (pagelayout/footer/page_formats.tpl) names the address of the request and is filled in the
+   same way. *}
 {def $el_user = fetch( 'user', 'current_user' )}
 {set-block scope=global variable=exp_dynamic_parts}1{/set-block}
 {set-block variable=$el_layout_html}
@@ -128,8 +130,9 @@
 {/set-block}
 {set-block scope=global variable=exp_dynamic_parts}0{/set-block}
 {set-block variable=$el_user_menu}{cache-block keys=array( 'user-menu', $el_user.contentobject_id, $el_user.role_id_list|implode( ',' ), $el_user.limited_assignment_value_list|implode( ',' ), $el_user.is_logged_in )}{include uri='design:pagelayout/header/user_menu.tpl'}{/cache-block}{/set-block}
-{$el_layout_html|explode( '<!--exp-dynamic:user_menu-->' )|implode( $el_user_menu )}
-{undef $el_path_attr $el_user $el_layout_html $el_user_menu}
+{set-block variable=$el_page_formats}{include uri='design:pagelayout/footer/page_formats.tpl'}{/set-block}
+{$el_layout_html|explode( '<!--exp-dynamic:user_menu-->' )|implode( $el_user_menu )|explode( '<!--exp-dynamic:page_formats-->' )|implode( $el_page_formats )}
+{undef $el_path_attr $el_user $el_layout_html $el_user_menu $el_page_formats}
 {else}
 {include uri='design:pagelayout/header.tpl'}
 

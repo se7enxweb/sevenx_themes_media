@@ -133,6 +133,12 @@
         {% set ft_links_rid = null %}
 {% set ft_links_object = null %}
 
+        
+        {% if exp_and(is_set(expvar('exp_dynamic_parts', '')), eq(expvar('exp_dynamic_parts', ''), '1')) %}
+<!--exp-dynamic:page_formats-->{% else %}
+{% expinclude uri='design:pagelayout/footer/page_formats.tpl' %}
+{% endif %}
+
         <div class="footer-info">
                         {% expinclude uri='design:parts/cookie_settings_link.tpl' %}
 
@@ -149,4 +155,4 @@
     </div>
 </footer>{% endif %}
 {% set ft_site_info = null %}
-{# exp:template:convert tpl->twig md5:8f1c207f0d3df5763f85ced23593fab4 from templates/pagelayout/footer.tpl -- generated; a file changed by hand is not replaced without --force #}
+{# exp:template:convert tpl->twig md5:6ceddd468c0ec9fb3b9dd6d244af9e8e from templates/pagelayout/footer.tpl -- generated; a file changed by hand is not replaced without --force #}

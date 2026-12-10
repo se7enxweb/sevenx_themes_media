@@ -270,3 +270,43 @@
   .exp-tour-btn,
   .exp-tour-text p + p a { width: 100%; justify-content: center; }
 }
+
+/* ── Page formats line: pagelayout/footer.tpl ────────────────────────────── */
+/* Print, OPML and Outline of the page, one icon link each, on a line of their own between the footer links and
+   the cookie settings link. The footer is the design's dark band in every color mode (--exp-footer), so the
+   icons take the footer's text color and its hover grey. Every link is a 44px square (--exp-target), on
+   phones too, and the line wraps instead of overflowing. */
+.site-footer .footer-formats ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .25rem 1rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+}
+.site-footer .footer-formats a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--exp-target, 2.75rem);
+  min-height: var(--exp-target, 2.75rem);
+  color: inherit;
+  border-radius: var(--bs-border-radius, .375rem);
+}
+.site-footer .footer-formats a:focus-visible {
+  outline: 2px solid var(--bs-primary, #FED82F);
+  outline-offset: 2px;
+}
+.site-footer .footer-formats-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: currentColor;
+}
+@media (max-width: 575.98px) {
+  .site-footer .footer-formats ul { gap: .25rem .75rem; }
+  .site-footer .footer-formats-icon { width: 1.25rem; height: 1.25rem; }
+}
+@media print {
+  .site-footer .footer-formats { display: none; }
+}

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Chế độ màu: Theo hệ thống</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Trang này ở các định dạng khác</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>In trang này</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Trang này dưới dạng OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Dàn ý của trang này</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

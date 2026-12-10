@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Ụdị agba: Soro sistemụ</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Peeji a n&apos;ụdị ndị ọzọ</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Bipụta peeji a</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Peeji a dị ka OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Ndepụta isi nke peeji a</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Modalità tal-kulur: Skont is-sistema</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Din il-paġna f&apos;formati oħra</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Stampa din il-paġna</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Din il-paġna bħala OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Skema ta&apos; din il-paġna</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

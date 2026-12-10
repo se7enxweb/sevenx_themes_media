@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Moda rengan: Li gorî pergalê</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ev rûpel di formatên din de</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Vê rûpelê çap bike</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ev rûpel wek OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Xêzkirina vê rûpelê</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

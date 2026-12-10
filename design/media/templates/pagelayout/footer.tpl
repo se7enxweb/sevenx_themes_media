@@ -118,6 +118,10 @@
         {/if}
         {undef $ft_links_rid $ft_links_object}
 
+        {* The page formats line (Print, OPML, Outline of this page): pagelayout/footer/page_formats.tpl. It names
+           the address of the request, so inside a cached layout it is a marker that pagelayout.tpl fills in. *}
+        {if and( is_set( $#exp_dynamic_parts ), eq( $#exp_dynamic_parts, '1' ) )}<!--exp-dynamic:page_formats-->{else}{include uri='design:pagelayout/footer/page_formats.tpl'}{/if}
+
         <div class="footer-info">
                         {include uri='design:parts/cookie_settings_link.tpl'}
 

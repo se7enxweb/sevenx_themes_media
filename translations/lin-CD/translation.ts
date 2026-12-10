@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Lolenge ya langi: Landa sistɛmɛ</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Lokasa oyo na ndenge mosusu</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Bimisa lokasa oyo</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Lokasa oyo lokola OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Molɔngɔ ya lokasa oyo</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

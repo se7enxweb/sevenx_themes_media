@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Ipo àwọ̀: Tẹ̀lé ẹ̀rọ</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ojú-ìwé yìí ní àwọn ọ̀nà míràn</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Tẹ ojú-ìwé yìí jáde</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ojú-ìwé yìí gẹ́gẹ́ bí OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Ìlapa ojú-ìwé yìí</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Mod culori: Ca sistemul</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Această pagină în alte formate</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Tipărește această pagină</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Această pagină ca OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Schița acestei pagini</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

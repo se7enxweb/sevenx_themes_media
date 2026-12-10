@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Modaliteti i ngjyrave: Sipas sistemit</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Kjo faqe në formate të tjera</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Printo këtë faqe</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Kjo faqe si OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Skica e kësaj faqeje</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

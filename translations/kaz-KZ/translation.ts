@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Түс режимі: Жүйе бойынша</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Бұл бет басқа пішімдерде</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Бұл бетті басып шығару</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Бұл бет OPML ретінде</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Бұл беттің құрылымы</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

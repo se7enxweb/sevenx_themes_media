@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Color mode: Follow di system</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Dis page for oda format</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Print dis page</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Dis page as OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Outline of dis page</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Fomba loko: Araka ny rafitra</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ity pejy ity amin&apos;ny endrika hafa</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Atonty ity pejy ity</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ity pejy ity ho OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Drafitr&apos;ity pejy ity</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

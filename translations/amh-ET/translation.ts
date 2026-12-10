@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>የቀለም ሁነታ፦ ስርዓቱን ተከተል</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ይህ ገጽ በሌሎች ቅርጸቶች</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ይህን ገጽ አትም</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ይህ ገጽ እንደ OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>የዚህ ገጽ ማውጫ</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

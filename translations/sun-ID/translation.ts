@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Mode warna: Nuturkeun sistem</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Kaca ieu dina format séjén</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Citak kaca ieu</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Kaca ieu salaku OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Rangka kaca ieu</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

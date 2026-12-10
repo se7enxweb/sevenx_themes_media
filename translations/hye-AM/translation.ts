@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Գունային ռեժիմ՝ Ըստ համակարգի</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Այս էջը այլ ձևաչափերով</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Տպել այս էջը</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Այս էջը OPML ձևաչափով</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Այս էջի կառուցվածքը</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

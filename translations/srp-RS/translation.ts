@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Режим боја: Према систему</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ова страница у другим форматима</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Одштампај ову страницу</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ова страница као OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Структура ове странице</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

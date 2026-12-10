@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Spalvų režimas: Pagal sistemą</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Šis puslapis kitais formatais</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Spausdinti šį puslapį</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Šis puslapis kaip OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Šio puslapio struktūra</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

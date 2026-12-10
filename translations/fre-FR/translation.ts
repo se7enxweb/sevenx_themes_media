@@ -147,6 +147,22 @@
         <source>Color mode: Follow system</source>
         <translation>Mode de couleur : selon le système</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Cette page dans d&apos;autres formats</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Imprimer cette page</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Cette page en OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Plan de cette page</translation>
+    </message>
 </context>
 <context>
     <name>design/media/lead_form</name>

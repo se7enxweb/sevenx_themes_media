@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Embeera ya langi: Goberera sisitimu</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Omuko guno mu ngeri endala</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Kuba omuko guno</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Omuko guno nga OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Ensengeka y&apos;omuko guno</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

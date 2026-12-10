@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Barvni način: Po sistemu</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ta stran v drugih oblikah</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Natisni to stran</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ta stran kot OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Oris te strani</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

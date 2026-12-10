@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Värvirežiim: Süsteemi järgi</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>See leht teistes vormingutes</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Prindi see leht</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>See leht OPML-ina</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Selle lehe liigendus</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

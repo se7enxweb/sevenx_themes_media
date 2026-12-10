@@ -1267,6 +1267,22 @@
         <source>Color mode: Follow system</source>
         <translation>nguv lo&apos;: De&apos;wI&apos; tlha&apos;</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>nav&apos;e&apos; latlh mIwmey</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>nav&apos;e&apos; yInargh</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>nav&apos;e&apos; OPML Daq</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>nav&apos;e&apos; mIw</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

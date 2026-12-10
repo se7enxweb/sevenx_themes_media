@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Yanayin launi: Bi tsarin na&apos;ura</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Wannan shafi a wasu tsare-tsare</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Buga wannan shafi</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Wannan shafi a matsayin OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Tsarin wannan shafi</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

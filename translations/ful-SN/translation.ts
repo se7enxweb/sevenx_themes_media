@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Mbaydi noone: Rewu siistem</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Hello ngoo e mbaadi goo&apos;e</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Winndit hello ngoo</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Hello ngoo no OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Darnde hello ngoo</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

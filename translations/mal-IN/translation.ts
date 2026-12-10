@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>നിറ മോഡ്: സിസ്റ്റം പിന്തുടരുക</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ഈ പേജ് മറ്റ് ഫോർമാറ്റുകളിൽ</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ഈ പേജ് പ്രിന്റ് ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ഈ പേജ് OPML ആയി</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>ഈ പേജിന്റെ രൂപരേഖ</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

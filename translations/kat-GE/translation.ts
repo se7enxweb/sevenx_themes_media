@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>ფერის რეჟიმი: სისტემის მიხედვით</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ეს გვერდი სხვა ფორმატებში</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ამ გვერდის ბეჭდვა</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ეს გვერდი OPML-ის სახით</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>ამ გვერდის სტრუქტურა</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

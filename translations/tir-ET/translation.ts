@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>ኣገባብ ሕብሪ፦ ስርዓት ስዓብ</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>እዚ ገጽ ብኻልኦት ቅርጽታት</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ነዚ ገጽ ሕተም</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>እዚ ገጽ ከም OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>ኣውራ ቅርጺ እዚ ገጽ</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

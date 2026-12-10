@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>אופנא דגונא: בתר מערכתא</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ܦܐܬܐ ܗܕܐ ܒܐܣܟܡܐ ܐܚܪ̈ܢܐ</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ܛܒܘܥ ܦܐܬܐ ܗܕܐ</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ܦܐܬܐ ܗܕܐ ܐܝܟ OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>ܪܘܫܡܐ ܕܦܐܬܐ ܗܕܐ</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

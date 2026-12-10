@@ -1328,6 +1328,22 @@
         <source>Color mode: Follow system</source>
         <translation>Tryb kolorów: Jak w systemie</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ta strona w innych formatach</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Drukuj tę stronę</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ta strona jako OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Konspekt tej strony</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

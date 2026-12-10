@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>رەڭ ھالىتى: سىستېمىغا ئەگىشىش</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>بۇ بەت باشقا فورماتلاردا</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>بۇ بەتنى بېسىش</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>بۇ بەت OPML شەكلىدە</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>بۇ بەتنىڭ قۇرۇلمىسى</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Mode de color: Segons el sistema</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Aquesta pàgina en altres formats</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Imprimeix aquesta pàgina</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Aquesta pàgina en OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Esquema d&apos;aquesta pàgina</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

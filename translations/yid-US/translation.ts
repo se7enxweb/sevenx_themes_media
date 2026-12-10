@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>קאָלירן־מאָדע: ווי די סיסטעם</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>דער בלאַט אין אַנדערע פֿאָרמאַטן</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>דרוקט דעם בלאַט</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>דער בלאַט ווי OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>אַ שעמע פֿון דעם בלאַט</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

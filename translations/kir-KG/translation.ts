@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Түс режими: Тутум боюнча</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Бул барак башка форматтарда</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Бул баракты басып чыгаруу</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Бул барак OPML катары</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Бул барактын түзүмү</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

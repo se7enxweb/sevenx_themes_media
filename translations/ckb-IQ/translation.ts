@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>شێوازی ڕەنگ: بەپێی سیستەم</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ئەم پەڕەیە بە فۆرماتەکانی تر</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ئەم پەڕەیە چاپ بکە</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ئەم پەڕەیە وەک OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>پوختەی ئەم پەڕەیە</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

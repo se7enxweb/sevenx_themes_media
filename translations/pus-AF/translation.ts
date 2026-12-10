@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>د رنګ حالت: د سیسټم په څېر</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>دا پاڼه په نورو بڼو کې</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>دا پاڼه چاپ کړئ</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>دا پاڼه د OPML په توګه</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>د دې پاڼې جوړښت</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

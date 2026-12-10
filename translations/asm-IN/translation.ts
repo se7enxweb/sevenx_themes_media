@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>ৰঙৰ ধৰণ: ছিষ্টেম অনুসৰি</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>এই পৃষ্ঠাটো অন্য ফৰ্মেটত</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>এই পৃষ্ঠাটো প্ৰিণ্ট কৰক</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>এই পৃষ্ঠাটো OPML হিচাপে</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>এই পৃষ্ঠাৰ ৰূপৰেখা</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

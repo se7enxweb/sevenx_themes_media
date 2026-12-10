@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Mamiriro emavara: Tevera sisitimu</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Peji rino mune mamwe mafomati</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Prinda peji rino</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Peji rino se OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Hurongwa hwepeji rino</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

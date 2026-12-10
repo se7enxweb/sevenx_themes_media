@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Цветовой режим: Как в системе</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Эта страница в других форматах</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Распечатать эту страницу</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Эта страница в формате OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Структура этой страницы</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

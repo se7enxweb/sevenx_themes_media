@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

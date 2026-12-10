@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Farebný režim: Podľa systému</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Táto stránka v iných formátoch</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Vytlačiť túto stránku</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Táto stránka ako OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Osnova tejto stránky</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

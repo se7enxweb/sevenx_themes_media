@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Kɔla kwan: Di sistem no akyi</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Kratafa yi wɔ nhyehyɛe foforo mu</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Tintim kratafa yi</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Kratafa yi sɛ OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Kratafa yi nhyehyɛe tiawa</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>របៀបពណ៌៖ តាមប្រព័ន្ធ</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ទំព័រនេះក្នុងទម្រង់ផ្សេងទៀត</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>បោះពុម្ពទំព័រនេះ</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ទំព័រនេះជា OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>គ្រោងនៃទំព័រនេះ</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

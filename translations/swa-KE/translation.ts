@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Hali ya rangi: Fuata mfumo</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ukurasa huu katika miundo mingine</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Chapisha ukurasa huu</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ukurasa huu kama OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Muhtasari wa ukurasa huu</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

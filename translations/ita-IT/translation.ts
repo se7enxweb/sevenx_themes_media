@@ -1328,6 +1328,22 @@
         <source>Color mode: Follow system</source>
         <translation>Modalità colore: Come il sistema</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Questa pagina in altri formati</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Stampa questa pagina</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Questa pagina come OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Struttura di questa pagina</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

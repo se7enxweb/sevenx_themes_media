@@ -1324,6 +1324,22 @@
         <source>Color mode: Follow system</source>
         <translation>Kleurmodus: Systeem volgen</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Deze pagina in andere formaten</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Deze pagina afdrukken</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Deze pagina als OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Overzicht van deze pagina</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

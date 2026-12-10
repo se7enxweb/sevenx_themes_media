@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>โหมดสี: ตามระบบ</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>หน้านี้ในรูปแบบอื่น</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>พิมพ์หน้านี้</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>หน้านี้เป็น OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>โครงร่างของหน้านี้</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

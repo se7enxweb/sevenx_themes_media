@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Реҷаи ранг: Мувофиқи система</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ин саҳифа дар форматҳои дигар</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Чопи ин саҳифа</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ин саҳифа ҳамчун OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Сохтори ин саҳифа</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Kolore modua: Sistemaren arabera</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Orri hau beste formatu batzuetan</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Inprimatu orri hau</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Orri hau OPML gisa</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Orri honen eskema</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

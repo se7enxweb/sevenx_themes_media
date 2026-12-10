@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Төс режимы: Система буенча</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Бу бит башка форматларда</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Бу битне бастыру</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Бу бит OPML рәвешендә</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Бу битнең төзелеше</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Колірний режим: Як у системі</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ця сторінка в інших форматах</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Надрукувати цю сторінку</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ця сторінка у форматі OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Структура цієї сторінки</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

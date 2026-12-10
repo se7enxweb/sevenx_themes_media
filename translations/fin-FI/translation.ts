@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Väritila: Järjestelmän mukaan</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Tämä sivu muissa muodoissa</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Tulosta tämä sivu</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Tämä sivu OPML-muodossa</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Tämän sivun jäsennys</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

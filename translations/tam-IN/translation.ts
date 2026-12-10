@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>வண்ணப் பயன்முறை: சிஸ்டத்தைப் பின்பற்று</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>இந்தப் பக்கம் பிற வடிவங்களில்</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>இந்தப் பக்கத்தை அச்சிடு</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>இந்தப் பக்கம் OPML ஆக</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>இந்தப் பக்கத்தின் சுருக்க வடிவம்</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

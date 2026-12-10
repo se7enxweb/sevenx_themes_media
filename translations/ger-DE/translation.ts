@@ -527,6 +527,22 @@
         <source>Color mode: Follow system</source>
         <translation>Farbmodus: Wie das System</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Diese Seite in anderen Formaten</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Diese Seite drucken</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Diese Seite als OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Gliederung dieser Seite</translation>
+    </message>
 </context>
 <context>
     <name>kernel/classes/datatypes</name>

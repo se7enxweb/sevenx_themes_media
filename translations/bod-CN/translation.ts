@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>ཚོས་གཞིའི་རྣམ་པ། མ་ལག་ལྟར།</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ཤོག་ངོས་འདི་རྣམ་གཞག་གཞན་དུ།</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ཤོག་ངོས་འདི་པར་འདེབས།</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ཤོག་ངོས་འདི་ OPML ལྟར།</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>ཤོག་ངོས་འདིའི་སྤྱི་ཁོག</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>ໂໝດສີ: ຕາມລະບົບ</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ໜ້ານີ້ໃນຮູບແບບອື່ນ</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ພິມໜ້ານີ້</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ໜ້ານີ້ເປັນ OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>ໂຄງຮ່າງຂອງໜ້ານີ້</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

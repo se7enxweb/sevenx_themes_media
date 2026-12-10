@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Anamu melo: Topp sistem bi</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Xët wii ci yeneen melo</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Móol xët wii</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Xët wii niki OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Tëralinu xët wii</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

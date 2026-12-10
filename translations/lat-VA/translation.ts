@@ -1267,6 +1267,22 @@
         <source>Color mode: Follow system</source>
         <translation>Modus colorum: Ut systema</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Haec pagina aliis formis</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Hanc paginam imprime</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Haec pagina ut OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Adumbratio huius paginae</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

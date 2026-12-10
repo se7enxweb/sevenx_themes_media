@@ -1324,6 +1324,22 @@
         <source>Color mode: Follow system</source>
         <translation>Način boja: Prema sustavu</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ova stranica u drugim formatima</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Ispiši ovu stranicu</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ova stranica kao OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Pregled strukture ove stranice</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

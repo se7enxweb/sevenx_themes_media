@@ -1324,6 +1324,22 @@
         <source>Color mode: Follow system</source>
         <translation>Renk modu: Sisteme göre</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Bu sayfa diğer biçimlerde</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Bu sayfayı yazdır</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Bu sayfa OPML olarak</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Bu sayfanın ana hatları</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

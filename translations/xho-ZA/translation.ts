@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Imowudi yombala: Landela inkqubo</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Eli phepha ngezinye iifomathi</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Shicilela eli phepha</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Eli phepha njenge-OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Isishwankathelo seli phepha</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

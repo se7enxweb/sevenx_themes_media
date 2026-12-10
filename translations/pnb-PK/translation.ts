@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>رنگ موڈ: سسٹم مطابق</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ایہ صفحہ ہور فارمیٹاں وچ</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ایہ صفحہ پرنٹ کرو</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ایہ صفحہ OPML دے طور تے</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>ایس صفحے دا خاکہ</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

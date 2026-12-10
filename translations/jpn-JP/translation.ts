@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>カラーモード: システムに合わせる</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>このページの他の形式</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>このページを印刷</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>このページを OPML で表示</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>このページのアウトライン</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

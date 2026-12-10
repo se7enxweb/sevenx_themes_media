@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>రంగు మోడ్: సిస్టమ్ ప్రకారం</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ఈ పేజీ ఇతర ఫార్మాట్లలో</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ఈ పేజీని ముద్రించండి</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ఈ పేజీ OPML గా</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>ఈ పేజీ రూపురేఖ</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

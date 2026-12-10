@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Litastilling: Eins og kerfið</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Þessi síða á öðrum sniðum</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Prenta þessa síðu</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Þessi síða sem OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Efnisgrind þessarar síðu</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Haalata halluu: Sirna hordofi</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Fuulli kun bifoota biroon</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Fuula kana maxxansi</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Fuulli kun akka OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Qindoomina fuula kanaa</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

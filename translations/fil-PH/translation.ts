@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Mode ng kulay: Sundin ang system</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ang pahinang ito sa ibang mga format</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>I-print ang pahinang ito</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ang pahinang ito bilang OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Balangkas ng pahinang ito</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -125,6 +125,11 @@
         {$ft_links_rid = null}
 {$ft_links_object = null}
 
+        
+        {if and(is_set(expvar('exp_dynamic_parts', '')), eq(expvar('exp_dynamic_parts', ''), '1'))}
+<!--exp-dynamic:page_formats-->{else}
+{expinclude uri='design:pagelayout/footer/page_formats.tpl'}{/if}
+
         <div class="footer-info">
                         {expinclude uri='design:parts/cookie_settings_link.tpl'}
             <div>
@@ -140,4 +145,4 @@
     </div>
 </footer>{/if}
 {$ft_site_info = null}
-{* exp:template:convert tpl->stpl md5:e339c962e8b8043ca8097558a3fc7701 from templates/pagelayout/footer.tpl -- generated; a file changed by hand is not replaced without --force *}
+{* exp:template:convert tpl->stpl md5:3e5239927336c44a94a32fc977a97341 from templates/pagelayout/footer.tpl -- generated; a file changed by hand is not replaced without --force *}

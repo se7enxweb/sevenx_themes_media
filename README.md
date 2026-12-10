@@ -145,6 +145,21 @@ freedom).
 
 For more information or questions please contact info@se7enx.com
 
+Credits
+-------
+
+The footer's page formats line (Print, OPML, Outline) uses these icons:
+
+- OPML: `design/media/images/icons/opml-icon-mono.svg`, adapted from "OPML icon" by Ken Rossi,
+  The OPML Icon Project (opmlicons.com), via Wikimedia Commons
+  (https://commons.wikimedia.org/wiki/File:Opml-icon.svg), licensed
+  Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0,
+  https://creativecommons.org/licenses/by-sa/3.0/). The adaptation (one color,
+  line art on a 16 x 16 grid) is licensed CC BY-SA 3.0 as well; the original is
+  `opml-icon.svg` next to it. See `design/media/images/icons/README-opml-icon.txt`.
+- Print and Outline: Bootstrap Icons "printer" and "list-nested"
+  (https://icons.getbootstrap.com/), MIT License, Copyright (c) 2019-2024 The Bootstrap Authors.
+
 Requirements
 ------------
 

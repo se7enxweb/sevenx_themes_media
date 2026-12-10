@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Rang rejimi: Tizimga ko‘ra</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Bu sahifa boshqa formatlarda</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Bu sahifani chop etish</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Bu sahifa OPML sifatida</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Bu sahifaning tuzilishi</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

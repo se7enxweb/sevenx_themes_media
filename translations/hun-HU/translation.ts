@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Színmód: A rendszer szerint</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Ez az oldal más formátumokban</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Az oldal nyomtatása</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Ez az oldal OPML-ként</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Az oldal vázlata</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

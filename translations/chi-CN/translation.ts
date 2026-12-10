@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>颜色模式：跟随系统</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>此页面的其他格式</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>打印此页面</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>此页面的 OPML 格式</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>此页面的大纲</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Mũthemba wa rangi: Rũmĩrĩra sisitemu</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Rũrenda rũrũ na mĩhianĩre ĩngĩ</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Cabithia rũrenda rũrũ</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Rũrenda rũrũ ta OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Mũbango wa rũrenda rũrũ</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

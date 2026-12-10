@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Өнгөний горим: Системийн дагуу</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Энэ хуудас бусад форматаар</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Энэ хуудсыг хэвлэх</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Энэ хуудас OPML хэлбэрээр</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Энэ хуудасны бүдүүвч</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

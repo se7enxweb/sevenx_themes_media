@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Mode warna: Ikuti sistem</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Halaman ini dalam format lain</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Cetak halaman ini</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Halaman ini sebagai OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Kerangka halaman ini</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

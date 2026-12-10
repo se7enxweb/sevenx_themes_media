@@ -1328,6 +1328,22 @@
         <source>Color mode: Follow system</source>
         <translation>Fargemodus: Følg systemet</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Denne siden i andre formater</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Skriv ut denne siden</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Denne siden som OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Disposisjon av denne siden</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>වර්ණ ප්‍රකාරය: පද්ධතියට අනුව</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>මෙම පිටුව වෙනත් ආකෘතිවලින්</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>මෙම පිටුව මුද්‍රණය කරන්න</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>මෙම පිටුව OPML ලෙස</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>මෙම පිටුවේ දළ සටහන</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Aratau tae: Whai i te pūnaha</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Tēnei whārangi i ētahi atu hōputu</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Tāia tēnei whārangi</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Tēnei whārangi hei OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Te whakahuahua o tēnei whārangi</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

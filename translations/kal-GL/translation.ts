@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Qalipaat: Systemi malillugu</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Quppersagaq una allatut ilusilerlugu</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Quppersagaq una naqiteruk</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Quppersagaq una OPML-itut</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Quppersakkap uuma imarisai naatsumik</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Rəng rejimi: Sistemə uyğun</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Bu səhifə digər formatlarda</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Bu səhifəni çap edin</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Bu səhifə OPML kimi</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Bu səhifənin strukturu</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

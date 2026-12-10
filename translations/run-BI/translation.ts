@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Uburyo bw&apos;amabara: Kurikira sisitemu</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Uru rupapuro mu yindi mirongo</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Capa uru rupapuro</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Uru rupapuro nka OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Inyubakwa y&apos;uru rupapuro</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

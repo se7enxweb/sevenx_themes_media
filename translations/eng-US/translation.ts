@@ -1242,6 +1242,22 @@
         <source>Color mode: Follow system</source>
         <translation>Color mode: Follow system</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>This page in other formats</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Print this page</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>This page as OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Outline of this page</translation>
+    </message>
 </context>
 <context>
     <name>design/media/sitemap</name>

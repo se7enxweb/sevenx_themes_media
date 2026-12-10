@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Басан хорша: Системица</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ХӀара агӀо кхечу форматашкахь</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ХӀара агӀо зорба тоха</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ХӀара агӀо OPML санна</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>ХӀокху агӀон структура</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

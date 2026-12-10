@@ -2,7 +2,8 @@
    and the visitor's roles, limitations and signed-in state; the siteaccess is in every cache block's key, and a
    publish of content, of a layout or of a layout rule expires it. The visitor's own part, the user menu with
    the basket, is never kept: while exp_dynamic_parts is 1, pagelayout/header writes a marker in its place,
-   and the user menu is rendered fresh into it after the block, on every request. #}
+   and the user menu is rendered fresh into it after the block, on every request; so is the footer's page
+   formats line (pagelayout/footer/page_formats), which names the address of the request. #}
 {% set el_page_user = fetch('user', 'current_user') %}
 {% expsetblock variable='exp_dynamic_parts' scope='global' %}
 1{% endexpsetblock %}
@@ -146,7 +147,11 @@
 {% set el_user_menu %}
 {% expcacheblock id=5 keys=(['user-menu', el_page_user.contentobject_id, el_page_user.role_id_list|implode(','), el_page_user.limited_assignment_value_list|implode(','), el_page_user.is_logged_in]) %}{% expinclude uri='design:pagelayout/header/user_menu.tpl' %}{% endexpcacheblock %}
 {% endset %}
-{{ (el_page_html|explode('<!--exp-dynamic:user_menu-->'))|implode(el_user_menu) }}{% set el_page_html = null %}
+{% set el_page_formats %}
+{% expinclude uri='design:pagelayout/footer/page_formats.tpl' %}
+{% endset %}
+{{ (((el_page_html|explode('<!--exp-dynamic:user_menu-->'))|implode(el_user_menu))|explode('<!--exp-dynamic:page_formats-->'))|implode(el_page_formats) }}{% set el_page_html = null %}
 {% set el_user_menu = null %}
+{% set el_page_formats = null %}
 {% set el_page_user = null %}
 {# exp:template:convert tpl->twig md5:412d4afbed656f7fe9af12d1a016dc30 from pagelayout.tpl -- generated; a file changed by hand is not replaced without --force #}

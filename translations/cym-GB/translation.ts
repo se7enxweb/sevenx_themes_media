@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Modd lliw: Dilyn y system</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Y dudalen hon mewn fformatau eraill</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Argraffu&apos;r dudalen hon</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Y dudalen hon fel OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Amlinelliad o&apos;r dudalen hon</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Uburyo bw&apos;amabara: Kurikiza sisitemu</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Iyi paji mu yindi miterere</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Capa iyi paji</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Iyi paji nka OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Imbonerahamwe y&apos;iyi paji</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

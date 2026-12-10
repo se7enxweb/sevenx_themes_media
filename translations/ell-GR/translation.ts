@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Λειτουργία χρωμάτων: Όπως το σύστημα</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Αυτή η σελίδα σε άλλες μορφές</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Εκτύπωση αυτής της σελίδας</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Αυτή η σελίδα ως OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Διάγραμμα αυτής της σελίδας</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

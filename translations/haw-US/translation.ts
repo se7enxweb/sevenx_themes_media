@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Ke ʻano kala: E like me ka ʻōnaehana</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Kēia ʻaoʻao ma nā ʻano ʻē aʻe</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>E paʻi i kēia ʻaoʻao</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Kēia ʻaoʻao ma ke ʻano OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Ka papa kuhi o kēia ʻaoʻao</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

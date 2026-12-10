@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Faarfmodus: Wéi de System</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Dës Säit an anere Formater</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Dës Säit drécken</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Dës Säit als OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Gliddernung vun dëser Säit</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

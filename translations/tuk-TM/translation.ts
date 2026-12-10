@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Reňk tertibi: Ulgama görä</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Bu sahypa beýleki formatlarda</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Bu sahypany çap et</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Bu sahypa OPML görnüşinde</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Bu sahypanyň gurluşy</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

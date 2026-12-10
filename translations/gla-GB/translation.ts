@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Modh dathan: Lean an siostam</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>An duilleag seo ann am fòrmatan eile</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Clò-bhuail an duilleag seo</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>An duilleag seo mar OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Geàrr-chunntas air an duilleag seo</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

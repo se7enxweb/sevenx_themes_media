@@ -1266,6 +1266,22 @@
         <source>Color mode: Follow system</source>
         <translation>מצב צבע: לפי המערכת</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>דף זה בתבניות אחרות</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>הדפסת דף זה</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>דף זה כ-OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>מתאר של דף זה</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

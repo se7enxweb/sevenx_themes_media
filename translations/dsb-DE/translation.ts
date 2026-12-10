@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Barwowy modus: Pó systemje</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Toś ten bok w drugich formatach</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Toś ten bok śišćaś</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Toś ten bok ako OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Rozrědowanje toś togo boka</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

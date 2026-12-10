@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Mód datha: De réir an chórais</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>An leathanach seo i bhformáidí eile</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Priontáil an leathanach seo</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>An leathanach seo mar OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Imlíne an leathanaigh seo</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Imodi yombala: Landela isistimu</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Leli khasi ngezinye izinhlobo</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Phrinta leli khasi</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Leli khasi njenge-OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Uhlaka lwaleli khasi</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

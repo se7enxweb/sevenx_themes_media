@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Habka midabka: Raac nidaamka</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Boggan oo qaabab kale ah</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Daabac boggan</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Boggan oo ah OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Dulmarka boggan</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

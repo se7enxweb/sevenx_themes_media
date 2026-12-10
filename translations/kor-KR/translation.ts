@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>색상 모드: 시스템 설정</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>이 페이지의 다른 형식</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>이 페이지 인쇄</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>이 페이지를 OPML로</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>이 페이지의 개요</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

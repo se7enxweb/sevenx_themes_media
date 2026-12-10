@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>အရောင်မုဒ်- စနစ်အတိုင်း</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>ဤစာမျက်နှာကို အခြားပုံစံများဖြင့်</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>ဤစာမျက်နှာကို ပုံနှိပ်ရန်</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>ဤစာမျက်နှာကို OPML အဖြစ်</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>ဤစာမျက်နှာ၏ အကြမ်းဖျင်း</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

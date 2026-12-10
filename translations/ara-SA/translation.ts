@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>وضع الألوان: حسب النظام</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>هذه الصفحة بتنسيقات أخرى</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>اطبع هذه الصفحة</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>هذه الصفحة بتنسيق OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>مخطط هذه الصفحة</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>

@@ -1264,6 +1264,22 @@
         <source>Color mode: Follow system</source>
         <translation>Mode warna: Manut sistem</translation>
     </message>
+    <message>
+        <source>This page in other formats</source>
+        <translation>Kaca iki ing format liya</translation>
+    </message>
+    <message>
+        <source>Print this page</source>
+        <translation>Cithak kaca iki</translation>
+    </message>
+    <message>
+        <source>This page as OPML</source>
+        <translation>Kaca iki minangka OPML</translation>
+    </message>
+    <message>
+        <source>Outline of this page</source>
+        <translation>Kerangka kaca iki</translation>
+    </message>
 </context>
 <context>
     <name>design/standard/shop</name>
