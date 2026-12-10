@@ -8,6 +8,15 @@
    (images/icons/opml-icon-mono.svg, adapted from Ken Rossi's OPML icon, CC BY-SA 3.0; see
    images/icons/README-opml-icon.txt). *}
 {def $ft_here = cond( is_set( $requested_uri_string ), $requested_uri_string|trim( '/' ), '' )}
+{* A content page's $requested_uri_string is its address without the view parameters; they are put back from
+   $module_result.view_parameters, leaving out the ones the view only fills in by default (offset 0, a date part
+   that is false, an empty value), so /fitness/(offset)/10 links /layout/set/print/fitness/(offset)/10. *}
+{if and( $ft_here|contains( '/(' )|not, is_set( $module_result ), is_set( $module_result.view_parameters ), is_array( $module_result.view_parameters ) )}
+    {foreach $module_result.view_parameters as $ft_vp_name => $ft_vp_value}
+        {if or( is_array( $ft_vp_value ), is_object( $ft_vp_value ), $ft_vp_value|eq( false() ), $ft_vp_value|eq( '' ), and( $ft_vp_name|eq( 'offset' ), $ft_vp_value|int|eq( 0 ) ) )}{continue}{/if}
+        {set $ft_here = concat( $ft_here, '/(', $ft_vp_name, ')/', $ft_vp_value )}
+    {/foreach}
+{/if}
 <nav class="footer-formats" aria-label="{'This page in other formats'|i18n( 'design/media/pagelayout' )}">
     <ul>
         <li><a href={concat( '/layout/set/print/', $ft_here )|ezurl} aria-label="{'Print this page'|i18n( 'design/media/pagelayout' )}" title="{'Print this page'|i18n( 'design/media/pagelayout' )}" rel="nofollow"><svg class="footer-formats-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1"/><path d="M5 1a2 2 0 0 0-2 2v2H2a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1v1a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-1h1a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-1V3a2 2 0 0 0-2-2zM4 3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2H4zm1 5a2 2 0 0 0-2 2v1H2a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1v-1a2 2 0 0 0-2-2zm7 2v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1"/></svg></a></li>
