@@ -47,30 +47,5 @@
 {else}
     {$mt_license = xrowmetadata_license()}
 {/if}
-{expinclude uri='design:xrowmetadata/license_head.tpl' license=$mt_license json_ld=false}{$mt_license_ld = and($mt_license, $mt_license.show.json_ld)}
-{$mt_last = ($path_array|exp_count)|sub:1}
-<script type="application/ld+json">
-{ldelim}
-    "@context": "https://schema.org",{if $mt_license_ld}
-    "@graph": [
-    {ldelim}{/if}
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-    {foreach $path_array as $mt_index => $mt_item}
-        {ldelim}            "@type": "ListItem",
-            "name": {$mt_item.text|json_ld},
-            {if $mt_item.url|ne:'false'}
-"item": {(concat('https://', ezini('SiteSettings', 'SiteURL'), '/', $mt_item.url))|json_ld},{/if}
-            "position": {$mt_index|sum:1}
-        {rdelim}{if $mt_index|lt:$mt_last}
-,{/if}
-    {/foreach}
-    ]{if $mt_license_ld}
-    },
-    {$mt_license.json_ld_node}
-    ]{/if}
-}
-</script>{$mt_last = null}
-{$mt_license = null}
-{$mt_license_ld = null}
-{* exp:template:convert tpl->stpl md5:ef1e9e58b958fc8f3b8103a79ea54860 from templates/pagelayout/head/meta.tpl -- generated; a file changed by hand is not replaced without --force *}
+{expinclude uri='design:xrowmetadata/license_head.tpl' license=$mt_license json_ld=false}{$mt_license = null}
+{* exp:template:convert tpl->stpl md5:62964b3b73065cc6c3068d9f8b40de3c from templates/pagelayout/head/meta.tpl -- generated; a file changed by hand is not replaced without --force *}

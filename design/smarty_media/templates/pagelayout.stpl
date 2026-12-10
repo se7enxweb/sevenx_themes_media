@@ -45,7 +45,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2">
-    {expinclude uri='design:pagelayout/head/title.tpl'}    {expinclude uri='design:pagelayout/head/meta.tpl'}    {expinclude uri='design:pagelayout/head/link.tpl'}    {expinclude uri='design:pagelayout/head/style.tpl'}    {expinclude uri='design:pagelayout/head/script.tpl'}</head>
+    {expinclude uri='design:pagelayout/head/title.tpl'}    {expinclude uri='design:pagelayout/head/meta.tpl'}    {expinclude uri='design:pagelayout/head/link.tpl'}    {expinclude uri='design:pagelayout/head/breadcrumb_json_ld.tpl'}    {expinclude uri='design:pagelayout/head/style.tpl'}    {expinclude uri='design:pagelayout/head/script.tpl'}</head>
 <body>
 <div id="page" role="main">
     {$module_result.content}
@@ -56,9 +56,9 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2">
-        {expinclude uri='design:pagelayout/head/title.tpl'}    {expinclude uri='design:pagelayout/head/meta.tpl'}    {if $node}{if $node.class_identifier|eq:'ng_recipe'}
+        {expinclude uri='design:pagelayout/head/title.tpl'}    {expinclude uri='design:pagelayout/head/meta.tpl'}    {expinclude uri='design:pagelayout/head/link.tpl'}    {expinclude uri='design:pagelayout/head/breadcrumb_json_ld.tpl'}    {if $node}{if $node.class_identifier|eq:'ng_recipe'}
         {expinclude uri='design:pagelayout/head/recipe_schema.tpl' node=$node}    {/if}{/if}
-    {expinclude uri='design:pagelayout/head/link.tpl'}    {expinclude uri='design:pagelayout/head/style.tpl'}    {expinclude uri='design:pagelayout/head/script.tpl'}    {expinclude uri='design:parts/opengraph.tpl'}    {expinclude uri='design:parts/google_tag_manager_code_script.tpl'}</head>
+    {expinclude uri='design:pagelayout/head/style.tpl'}    {expinclude uri='design:pagelayout/head/script.tpl'}    {expinclude uri='design:parts/opengraph.tpl'}    {expinclude uri='design:parts/google_tag_manager_code_script.tpl'}</head>
 <body>{expinclude uri='design:pagelayout/accessibility_links.tpl'}{expinclude uri='design:parts/google_tag_manager_code_noscript.tpl'}{$el_layout = false}
 {$el_node_id = 0}
 {$mp = module_params()}

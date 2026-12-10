@@ -39,6 +39,7 @@
     {include uri='design:pagelayout/head/title.tpl'}
     {include uri='design:pagelayout/head/meta.tpl'}
     {include uri='design:pagelayout/head/link.tpl'}
+    {include uri='design:pagelayout/head/breadcrumb_json_ld.tpl'}
     {include uri='design:pagelayout/head/style.tpl'}
     {include uri='design:pagelayout/head/script.tpl'}
 </head>
@@ -57,10 +58,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2">
     {include uri='design:pagelayout/head/title.tpl'}
     {include uri='design:pagelayout/head/meta.tpl'}
+    {include uri='design:pagelayout/head/link.tpl'}
+    {include uri='design:pagelayout/head/breadcrumb_json_ld.tpl'}
     {if and($node, $node.class_identifier|eq('ng_recipe'))}
         {include uri='design:pagelayout/head/recipe_schema.tpl' node=$node}
     {/if}
-    {include uri='design:pagelayout/head/link.tpl'}
     {include uri='design:pagelayout/head/style.tpl'}
     {include uri='design:pagelayout/head/script.tpl'}
     {include uri='design:parts/opengraph.tpl'}

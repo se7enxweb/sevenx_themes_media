@@ -49,30 +49,5 @@
     {% set mt_license = xrowmetadata_license() %}
 {% endif %}
 {% expinclude uri='design:xrowmetadata/license_head.tpl' license=mt_license json_ld=false %}
-{% set mt_license_ld = exp_and(mt_license, mt_license.show.json_ld) %}
-{% set mt_last = (path_array|count)|sub(1) %}
-<script type="application/ld+json">
-{{ '{' }}
-    "@context": "https://schema.org",{% if mt_license_ld %}
-    "@graph": [
-    {{ '{' }}{% endif %}
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-    {% for mt_index, mt_item in path_array %}
-        {{ '{' }}            "@type": "ListItem",
-            "name": {{ mt_item.text|json_ld }},
-            {% if mt_item.url|ne('false') %}
-"item": {{ concat('https://', ezini('SiteSettings', 'SiteURL'), '/', mt_item.url)|json_ld }},{% endif %}
-            "position": {{ mt_index|sum(1) }}
-        }{% if mt_index|lt(mt_last) %}
-,{% endif %}
-    {% endfor %}
-    ]{% if mt_license_ld %}
-    },
-    {{ mt_license.json_ld_node }}
-    ]{% endif %}
-}
-</script>{% set mt_last = null %}
 {% set mt_license = null %}
-{% set mt_license_ld = null %}
-{# exp:template:convert tpl->twig md5:30664e86c4d353106ff606ebbcc0676d from templates/pagelayout/head/meta.tpl -- generated; a file changed by hand is not replaced without --force #}
+{# exp:template:convert tpl->twig md5:9a0506b36618c434ce481e87ceec10fd from templates/pagelayout/head/meta.tpl -- generated; a file changed by hand is not replaced without --force #}
