@@ -1,5 +1,9 @@
 # sevenx_themes_media changelog
 
+## 1.5.106 (2026-12-16)
+
+- Updated: The explayouts tables of share/db_schema.dba carry the Exponential Layouts 1.5 columns (explayouts_layout.main_language_code, explayouts_rule.activate_with_layout, explayouts_block.uuid and its index) and the tables explayouts_block_parameter_translation and explayouts_share. A new installation creates the explayouts tables from this schema before the explayouts schema runs, so with 1.5.105 and earlier the first layout it loaded stopped on an unknown column on every engine. Use explayouts 1.5.2 or later with this version; an installation made before gets the columns from the explayouts update files.
+
 ## 1.5.96 (2026-11-11)
 
 - Added: Generic node views of the media design (full, line, listitem, embed, embed-inline), so every content class shows in the media markup without a template or an override rule of its own. A class gets its own look by adding content/views/<view>/<class>.tpl. The generic full page shows the header, the first image, the intro, every other field with content, a form for the information collectors and a container's children, paged; it leaves out user accounts, passwords, two-step sign-in, page metadata, newsletter settings and empty fields.
