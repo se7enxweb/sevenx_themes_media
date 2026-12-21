@@ -1,7 +1,8 @@
 # sevenx_themes_media changelog
 
-## 1.5.106 (2026-12-16)
+## 1.5.106 (2026-12-21)
 
+- Updated: The layout block "Product highlight" is offered only in siteaccesses that use the media design. Its definition says SiteDesigns[]=media, which explayouts 1.5.2 and later read: a siteaccess whose SiteDesign and AdditionalSiteDesignList[] do not name the media design (the starter design of cjw_themes_jumper, for one) no longer offers a block it has no template for. The media siteaccesses keep it whatever they are called, so the installers write nothing for it. With an older explayouts the block is offered everywhere, as before. Reported by vmeyke in #6.
 - Updated: The explayouts tables of share/db_schema.dba carry the Exponential Layouts 1.5 columns (explayouts_layout.main_language_code, explayouts_rule.activate_with_layout, explayouts_block.uuid and its index) and the tables explayouts_block_parameter_translation and explayouts_share. A new installation creates the explayouts tables from this schema before the explayouts schema runs, so with 1.5.105 and earlier the first layout it loaded stopped on an unknown column on every engine. Use explayouts 1.5.2 or later with this version; an installation made before gets the columns from the explayouts update files.
 
 ## 1.5.96 (2026-11-11)
