@@ -1,9 +1,13 @@
 # sevenx_themes_media changelog
 
-## Unreleased
+## 1.5.107 (2026-12-28)
 
 - Added: The layout blocks list (list, grids, featured grid), gallery (slider, sushi bar) and product highlight draw an item in the item view type it has of its own (explayouts 1.6: "View type and visibility" of an item in the layout editor). With an older explayouts every item has the block's, as before.
 - Updated: The explayouts tables of share/db_schema.dba have the columns of explayouts 1.6 for the description of a layout, visibility, page cache, languages and item view types.
+- Updated: The breadcrumb leaves out folders and containers below the root, which only group content, in the page and in its structured data; a front page has no breadcrumb. The same in the media, Twig and Smarty designs.
+- Added: The table explayouts_layout_version (layout history) in share/db_schema.dba.
+- Added: The license text of the font Inter, next to its files.
+- Removed: Rows without a parent and the link rows of tags and URLs from the seed data; the content creates its own when it is imported.
 
 ## 1.5.106 (2026-12-21)
 
