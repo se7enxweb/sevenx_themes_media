@@ -1,5 +1,10 @@
 # sevenx_themes_media changelog
 
+## Unreleased
+
+- Added: The layout blocks list (list, grids, featured grid), gallery (slider, sushi bar) and product highlight draw an item in the item view type it has of its own (explayouts 1.6: "View type and visibility" of an item in the layout editor). With an older explayouts every item has the block's, as before.
+- Updated: The explayouts tables of share/db_schema.dba have the columns of explayouts 1.6 for the description of a layout, visibility, page cache, languages and item view types.
+
 ## 1.5.106 (2026-12-21)
 
 - Updated: The layout block "Product highlight" is offered only in siteaccesses that use the media design. Its definition says SiteDesigns[]=media, which explayouts 1.5.2 and later read: a siteaccess whose SiteDesign and AdditionalSiteDesignList[] do not name the media design (the starter design of cjw_themes_jumper, for one) no longer offers a block it has no template for. The media siteaccesses keep it whatever they are called, so the installers write nothing for it. With an older explayouts the block is offered everywhere, as before. Reported by vmeyke in #6.
