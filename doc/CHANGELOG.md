@@ -1,5 +1,9 @@
 # sevenx_themes_media changelog
 
+## Unreleased
+
+- Fixed: The language columns of the tag tables in share/db_schema.dba hold 64 bits, as eztags 2.4.39 has them, so a new installation can use tags in all 62 content languages and not only in the first 30. Existing sites get the columns from the upgrade of eztags.
+
 ## 1.5.108 (2026-12-28)
 
 - Fixed: The page of a YouTube, Vimeo or Dailymotion video shows the preview image from the first view on. The image was fetched and stored on the first view, but that view showed the neutral placeholder, and the view cache kept it.
