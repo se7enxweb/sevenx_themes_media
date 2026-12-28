@@ -1,5 +1,9 @@
 # sevenx_themes_media changelog
 
+## 1.5.108 (2026-12-28)
+
+- Fixed: The page of a YouTube, Vimeo or Dailymotion video shows the preview image from the first view on. The image was fetched and stored on the first view, but that view showed the neutral placeholder, and the view cache kept it.
+
 ## 1.5.107 (2026-12-28)
 
 - Added: The layout blocks list (list, grids, featured grid), gallery (slider, sushi bar) and product highlight draw an item in the item view type it has of its own (explayouts 1.6: "View type and visibility" of an item in the layout editor). With an older explayouts every item has the block's, as before.
