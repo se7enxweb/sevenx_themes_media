@@ -1,6 +1,6 @@
 # sevenx_themes_media changelog
 
-## Unreleased
+## 1.5.109 (2026-12-31)
 
 - Fixed: The language columns of the tag tables in share/db_schema.dba hold 64 bits, as eztags 2.4.39 has them, so a new installation can use tags in all 62 content languages and not only in the first 30. Existing sites get the columns from the upgrade of eztags.
 
